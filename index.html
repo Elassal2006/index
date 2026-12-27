@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مروه ❤ سيف</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap');
+
+*{box-sizing:border-box;margin:0;padding:0}
+
+body{
+font-family:'Cairo',sans-serif;
+background:linear-gradient(145deg,#171321,#30203d,#1b1728);
+color:white;
+min-height:100vh;
+overflow-x:hidden;
+}
+
+button,input,textarea{font-family:inherit}
+button{cursor:pointer;border:none}
+.hidden{display:none!important}
+
+#login{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:20px;
+}
+
+.login-box{
+background:#ffffff0c;
+border:1px solid #ffffff25;
+padding:35px 25px;
+border-radius:25px;
+width:100%;
+max-width:400px;
+text-align:center;
+backdrop-filter:blur(15px);
+box-shadow:0 15px 50px #0005;
+}
+
+.heart{
+font-size:65px;
+margin-bottom:15px;
+animation:pulse 1.5s infinite;
+}
+
+@keyframes pulse{
+50%{transform:scale(1.12)}
+}
+
+h1,h2{color:#ffd5e5}
+
+.login-box h1{font-size:30px;margin-bottom:10px}
+.login-box p{color:#d5c7dc;margin-bottom:22px}
+
+.password{
+width:100%;
+padding:15px;
+border-radius:12px;
+border:1px solid #ffffff35;
+background:#ffffff12;
+color:white;
+text-align:center;
+font-size:20px;
+outline:none;
+letter-spacing:5px;
+}
+
+.main-btn{
+background:linear-gradient(90deg,#d77da6,#a98bd2);
+color:white;
+padding:13px 22px;
+border-radius:12px;
+font-weight:bold;
+margin-top:15px;
+width:100%;
+font-size:16px;
+}
+
+#error{color:#ff9baf;margin-top:12px}
+
+header{text-align:center;padding:35px 15px 20px}
+header h1{font-size:30px;margin-bottom:8px}
+header p{color:#d6c4df}
+
+.container{max-width:850px;margin:auto;padding:15px}
+
+.card{
+background:#ffffff0c;
+border:1px solid #ffffff17;
+padding:23px;
+border-radius:20px;
+margin-bottom:18px;
+box-shadow:0 8px 25px #0002;
+}
+
+.card h2{font-size:21px;margin-bottom:15px}
+
+.counter{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:8px;
+margin-top:20px;
+}
+
+.counter div{
+background:#ffffff12;
+border-radius:13px;
+padding:13px 5px;
+text-align:center;
+}
+
+.counter strong{
+display:block;
+color:#ffc4dd;
+font-size:24px;
+}
+
+.counter small{color:#d5c5dd;font-size:11px}
+
+.menu{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:10px;
+margin:20px 0;
+}
+
+.menu button{
+padding:15px 8px;
+background:#ffffff12;
+color:white;
+border:1px solid #ffffff15;
+border-radius:13px;
+font-size:14px;
+}
+
+.menu button:hover{background:#d77da633}
+
+.section{display:none;animation:show .4s}
+.section.active{display:block}
+
+@keyframes show{
+from{opacity:0;transform:translateY(10px)}
+to{opacity:1;transform:translateY(0)}
+}
+
+.message{
+line-height:2.1;
+color:#f2e2ed;
+text-align:center;
+}
+
+.big-number{
+font-size:45px;
+color:#ffc4dd;
+text-align:center;
+}
+
+textarea,.text-input{
+width:100%;
+padding:13px;
+background:#ffffff12;
+border:1px solid #ffffff30;
+border-radius:12px;
+color:white;
+outline:none;
+margin:10px 0;
+}
+
+textarea{resize:vertical;min-height:100px}
+textarea::placeholder,.text-input::placeholder{color:#c9b6cf}
+
+.reason{
+font-size:19px;
+text-align:center;
+color:#ffe1ed;
+padding:25px 5px;
+min-height:100px;
+line-height:2;
+}
+
+.item{
+background:#ffffff12;
+border-radius:12px;
+padding:13px;
+margin-top:10px;
+line-height:1.8;
+overflow-wrap:anywhere;
+}
+
+.small-btn{
+background:#d77da6;
+color:white;
+padding:10px 20px;
+border-radius:10px;
+margin-top:10px;
+}
+
+.back-btn{
+background:#ffffff18;
+color:white;
+padding:9px 17px;
+border-radius:10px;
+margin-bottom:15px;
+}
+
+#musicButton{
+position:fixed;
+bottom:18px;
+left:18px;
+z-index:999;
+background:#d77da6;
+color:white;
+padding:13px 17px;
+border-radius:30px;
+font-size:14px;
+box-shadow:0 5px 20px #0005;
+}
+
+footer{
+text-align:center;
+padding:30px 10px;
+color:#c8b6d1;
+font-size:13px;
+}
+
+@media(max-width:450px){
+header h1{font-size:25px}
+.counter strong{font-size:19px}
+.counter small{font-size:10px}
+.card{padding:17px}
+}
+</style>
+</head>
+
+<body>
+
+<!-- شاشة الدخول -->
+
+<div id="login">
+<div class="login-box">
+
+<div class="heart">❤️</div>
+
+<h1>مروه <span style="color:#ff8bac">❤</span> سيف</h1>
+
+<p>حكاية جميلة بدأت ولسه مكملة ❤️</p>
+
+<input type="password"
+id="password"
+class="password"
+placeholder="كلمة السر"
+maxlength="20">
+
+<button class="main-btn" onclick="login()">
+افتح حكايتنا ❤️
+</button>
+
+<div id="error"></div>
+
+</div>
+</div>
+
+<!-- الموقع -->
+
+<div id="website" class="hidden">
+
+<header>
+<h1>مروه ❤ سيف</h1>
+<p>كل سنة وإنتوا أجمل حكاية ❤️</p>
+</header>
+
+<div class="container">
+
+<!-- العداد -->
+
+<div class="card">
+<h2 style="text-align:center">⏳ عداد حكايتنا</h2>
+
+<p class="message">
+من يوم 26 أكتوبر 2026، وكل يوم بيضيف ذكرى جديدة.
+</p>
+
+<div class="counter">
+<div><strong id="days">0</strong><small>يوم</small></div>
+<div><strong id="hours">0</strong><small>ساعة</small></div>
+<div><strong id="minutes">0</strong><small>دقيقة</small></div>
+<div><strong id="seconds">0</strong><small>ثانية</small></div>
+</div>
+</div>
+
+<!-- الترحيب -->
+
+<div class="card">
+<h2 style="text-align:center">رسالة ليكم 💌</h2>
+
+<p class="message">
+مع بداية سنة جديدة، حبيت أعملكم مكان صغير
+يجمع شوية من الكلام الحلو والذكريات
+والأمنيات اللي نفسنا تتحقق.
+
+<br><br>
+
+أتمنى تكون السنة الجديدة مليانة أيام حلوة
+ونجاحات وذكريات جميلة.
+
+<br><br>
+
+كل سنة ومروه وسيف بخير ❤️
+</p>
+</div>
+
+<!-- القائمة -->
+
+<div class="menu">
+<button onclick="openSection('reasons')">❤️ 100 سبب</button>
+<button onclick="openSection('wishes')">✨ صندوق الأمنيات</button>
+<button onclick="openSection('memories')">📸 الذكريات</button>
+<button onclick="openSection('random')">💌 رسالة عشوائية</button>
+<button onclick="openSection('quiz')">🧩 اختبر ذاكرتك</button>
+<button onclick="openSection('future')">🌙 رسالة المستقبل</button>
+<button onclick="openSection('letter')">💗 جواب السنة الجديدة</button>
+<button onclick="openSection('surprise')">🎁 المفاجأة</button>
+</div>
+
+<!-- 100 سبب -->
+
+<div id="reasons" class="card section">
+<button class="back-btn" onclick="closeSections()">← الرئيسية</button>
+
+<h2 style="text-align:center">100 سبب ❤️</h2>
+
+<p class="message">كل ضغطة تكشف سبب جديد.</p>
+
+<div class="big-number" id="reasonNumber">0 / 100</div>
+
+<div class="reason" id="reasonText">
+اضغط عشان تكتشف أول سبب ❤️
+</div>
+
+<button class="main-btn" onclick="nextReason()">
+اكشف السبب التالي
+</button>
+</div>
+
+<!-- الأمنيات -->
+
+<div id="wishes" class="card section">
+<button class="back-btn" onclick="closeSections()">← الرئيسية</button>
+
+<h2>سماء الأمنيات ✨</h2>
+
+<p class="message">اكتب أمنية نفسك تحققها في السنة الجديدة.</p>
+
+<textarea id="wishInput" placeholder="أمنيتي في السنة الجديدة هي..."></textarea>
+
+<button class="main-btn" onclick="addWish()">احفظ أمنيتي ✨</button>
+
+<div id="wishList"></div>
+</div>
+
+<!-- الذكريات -->
+
+<div id="memories" class="card section">
+<button class="back-btn" onclick="closeSections()">← الرئيسية</button>
+
+<h2>ألبوم الذكريات 📸</h2>
+
+<p class="message">اكتب موقف أو ذكرى نفسك تفضل موجودة.</p>
+
+<input id="memoryTitle" class="text-input" placeholder="عنوان الذكرى">
+
+<textarea id="memoryInput" placeholder="اكتب تفاصيل الذكرى..."></textarea>
+
+<button class="main-btn" onclick="addMemory()">إضافة الذكرى</button>
+
+<div id="memoryList"></div>
+</div>
+
+<!-- الرسائل العشوائية -->
+
+<div id="random" class="card section">
+<button class="back-btn" onclick="closeSections()">← الرئيسية</button>
+
+<h2>رسالة عشوائية 💌</h2>
+
+<div class="reason" id="randomMessage">
+في رسائل كتير مستنياك هنا ❤️
+</div>
+
+<button class="main-btn" onclick="randomMessage()">افتح رسالة جديدة</button>
+</div>
+
+<!-- الاختبار -->
+
+<div id="quiz" class="card section">
+<button class="back-btn" onclick="closeSections()">← الرئيسية</button>
+
+<h2>اختبر ذاكرتك 🧩</h2>
+
+<p class="message">إيه التاريخ اللي بدأ منه عداد حكايتنا؟</p>
+
+<button class="main-btn" onclick="checkQuiz('26/10/2026')">26/10/2026</button>
+
+<button class="main-btn" onclick="checkQuiz('01/01/2027')">01/01/2027</button>
+
+<button class="main-btn" onclick="checkQuiz('14/02/2027')">14/02/2027</button>
+
+<div class="reason" id="quizResult"></div>
+</div>
+
+<!-- المستقبل -->
+
+<div id="future" class="card section">
+<button class="back-btn" onclick="closeSections()">← الرئيسية</button>
+
+<h2>رسالة من المستقبل 🌙</h2>
+
+<p class="message">
+إلى أنفسنا في آخر يوم من سنة 2027...
+
+<br><br>
+
+يا ترى حققنا الأحلام اللي كنا بنخطط ليها؟
+يا ترى عشنا أيام جميلة؟
+يا ترى عندنا ذكريات جديدة نحكيها؟
+
+<br><br>
+
+أتمنى لما نرجع نقرأ الرسالة دي نكون فخورين
+بكل خطوة خدناها، وبكل حاجة جميلة حصلت.
+
+<br>
+
+سنة سعيدة علينا ❤️
+</p>
+</div>
+
+<!-- جواب السنة الجديدة -->
+
+<div id="letter" class="card section">
+<button class="back-btn" onclick="closeSections()">← الرئيسية</button>
+
+<h2>جواب السنة الجديدة 💗</h2>
+
+<p class="message">
+سنة جديدة بتبدأ، ومعاها صفحة جديدة وأحلام
+كتير وأيام لسه مستنيانا.
+
+<br><br>
+
+أتمنى تكون سنة فيها راحة بال، ونجاح،
+وضحكة من القلب، وتحقيق لكل الأمنيات.
+
+<br><br>
+
+شكراً على كل لحظة جميلة، وكل موقف
+خلّى الأيام أحلى.
+
+<br><br>
+
+كل سنة وإنتوا بخير، وسنة 2027 تكون
+بداية لحاجات أجمل بكتير ❤️
+</p>
+</div>
+
+<!-- المفاجأة -->
+
+<div id="surprise" class="card section">
+<button class="back-btn" onclick="closeSections()">← الرئيسية</button>
+
+<h2 style="text-align:center">في مفاجأة ليكم 🎁</h2>
+
+<div class="big-number">🎁</div>
+
+<p class="message" id="surpriseText">
+مستعدين تكتشفوا المفاجأة؟
+</p>
+
+<button class="main-btn" onclick="revealSurprise()">افتح الهدية</button>
+</div>
+
+</div>
+
+<footer>
+صُنعت بكل الحب ❤️
+<br>
+مروه ❤ سيف
+<br>
+بداية حكاية جديدة في 2027
+</footer>
+
+</div>
+
+<!-- ملف الموسيقى -->
+<audio id="loveSong" loop>
+<source src="song.mp3" type="audio/mpeg">
+</audio>
+
+<button onclick="toggleMusic()" id="musicButton" class="hidden">
+🎵 تشغيل الأغنية
+</button>
+
+<script>
+
+// كلمة السر
+
+const PASSWORD = "162009";
+
+// تاريخ بداية العداد
+
+const START_DATE = new Date(2026,9,26,0,0,0);
+
+// الموسيقى
+
+const loveSong = document.getElementById("loveSong");
+
+function login(){
+
+const password = document.getElementById("password").value;
+
+if(password === PASSWORD){
+
+document.getElementById("login").classList.add("hidden");
+
+document.getElementById("website").classList.remove("hidden");
+
+document.getElementById("musicButton").classList.remove("hidden");
+
+// محاولة تشغيل الأغنية بعد الضغط على الدخول
+
+loveSong.play().then(()=>{
+document.getElementById("musicButton").textContent="⏸ إيقاف الأغنية";
+}).catch(()=>{
+document.getElementById("musicButton").textContent="🎵 تشغيل الأغنية";
+});
+
+updateCounter();
+
+}else{
+
+document.getElementById("error").textContent=
+"كلمة السر غير صحيحة، حاول مرة تانية ❤️";
+
+}
+
+}
+
+document.getElementById("password").addEventListener("keydown",function(e){
+if(e.key==="Enter")login();
+});
+
+// تشغيل وإيقاف الموسيقى
+
+function toggleMusic(){
+
+if(loveSong.paused){
+
+loveSong.play().then(()=>{
+document.getElementById("musicButton").textContent="⏸ إيقاف الأغنية";
+}).catch(()=>{
+alert("تأكد من وجود ملف song.mp3 بجوار index.html");
+});
+
+}else{
+
+loveSong.pause();
+
+document.getElementById("musicButton").textContent="🎵 تشغيل الأغنية";
+
+}
+
+}
+
+// العداد
+
+function updateCounter(){
+
+let difference = new Date()-START_DATE;
+
+if(difference<0)difference=0;
+
+const days=Math.floor(difference/86400000);
+const hours=Math.floor((difference%86400000)/3600000);
+const minutes=Math.floor((difference%3600000)/60000);
+const seconds=Math.floor((difference%60000)/1000);
+
+document.getElementById("days").textContent=days;
+document.getElementById("hours").textContent=hours;
+document.getElementById("minutes").textContent=minutes;
+document.getElementById("seconds").textContent=seconds;
+
+}
+
+setInterval(updateCounter,1000);
+
+// التنقل
+
+function openSection(id){
+
+closeSections();
+
+document.getElementById(id).classList.add("active");
+
+window.scrollTo({top:0,behavior:"smooth"});
+
+}
+
+function closeSections(){
+
+document.querySelectorAll(".section").forEach(section=>{
+section.classList.remove("active");
+});
+
+}
+
+// الأسباب المائة
+
+const reasons=[
+
+"لأن وجودك بيضيف معنى جميل للأيام.",
+"لأنك شخص مختلف.",
+"لأن كلامك بيترك أثر جميل.",
+"لأنك بتعرف تخلّي اللحظات العادية مميزة.",
+"لأنك بتسمع باهتمام.",
+"لأنك صريح وواضح.",
+"لأن ضحكتك جميلة.",
+"لأنك بتعرف تدعم اللي حواليك.",
+"لأنك عندك أحلام وطموحات.",
+"لأنك بتسعى تكون أفضل.",
+"لأنك بتقدر التفاصيل الصغيرة.",
+"لأنك بتعرف قيمة الوقت.",
+"لأنك بتفهم من غير كلام كتير.",
+"لأنك بتحب تساعد غيرك.",
+"لأنك بتعرف تفرح بالإنجازات.",
+"لأنك عندك قلب طيب.",
+"لأنك بتعرف تعتذر.",
+"لأنك بتقدر الصراحة.",
+"لأنك بتخلي الكلام له طعم مختلف.",
+"لأنك بتحترم الآخرين.",
+"لأنك بتعرف تتعامل مع المواقف.",
+"لأنك بتشجع على النجاح.",
+"لأنك بتحب تتعلم.",
+"لأنك بتعرف قيمة العيلة.",
+"لأنك بتفكر في المستقبل.",
+"لأنك بتقدر اللحظات البسيطة.",
+"لأنك عندك روح جميلة.",
+"لأنك بتعرف تكون سند.",
+"لأنك بتشارك التفاصيل.",
+"لأنك بتعرف تضحك من قلبك.",
+"لأنك بتفكر قبل ما تتكلم.",
+"لأنك بتحترم الاختلاف.",
+"لأنك عندك طموح.",
+"لأنك بتعرف تسمع.",
+"لأنك بتعرف قيمة الوعود.",
+"لأنك بتحب الخير.",
+"لأنك شخص مميز.",
+"لأنك بتعرف تشجع.",
+"لأنك بتحب التطور.",
+"لأنك بتعرف قيمة الصداقة.",
+"لأنك بتقدر المشاعر.",
+"لأنك بتعرف تقول كلام حلو.",
+"لأنك بتحب النجاح.",
+"لأنك عندك أهداف.",
+"لأنك بتعرف تتصرف بحكمة.",
+"لأنك بتعرف تحافظ على الذكريات.",
+"لأنك بتقدر الوقت الجميل.",
+"لأنك بتعرف تساند.",
+"لأنك بتحب الحياة.",
+"لأنك بتعرف تتجاوز الصعوبات.",
+"لأنك بتعرف معنى الاهتمام.",
+"لأنك بتشارك الضحكة.",
+"لأنك عندك شخصية جميلة.",
+"لأنك بتعرف قيمة الثقة.",
+"لأنك بتقدر التعب والمجهود.",
+"لأنك بتعرف تفرّح غيرك.",
+"لأنك بتحب التفاصيل.",
+"لأنك شخص متفهم.",
+"لأنك بتعرف قيمة الاحترام.",
+"لأنك بتعرف تكون إيجابي.",
+"لأنك بتسعى تحقق أحلامك.",
+"لأنك بتعرف تشوف الجمال في البسيط.",
+"لأنك بتحب المفاجآت.",
+"لأنك بتعرف تحكي حكايات.",
+"لأنك عندك طاقة جميلة.",
+"لأنك بتعرف تدي أمل.",
+"لأنك بتقدر اللحظات الهادية.",
+"لأنك بتعرف تكون على طبيعتك.",
+"لأنك بتحب تساعد.",
+"لأنك بتعرف معنى الوفاء.",
+"لأنك عندك أحلام كبيرة.",
+"لأنك بتعرف تخطط.",
+"لأنك بتحب تتقدم.",
+"لأنك بتعرف قيمة العطاء.",
+"لأنك بتقدر الكلام الصادق.",
+"لأنك بتعرف تحافظ على الوعود.",
+"لأنك بتعرف تخلق ذكريات.",
+"لأنك بتحب تضحك.",
+"لأنك بتعرف تكون لطيف.",
+"لأنك بتقدر المواقف الحلوة.",
+"لأنك عندك روح متفائلة.",
+"لأنك بتعرف تشارك السعادة.",
+"لأنك بتحب الحياة الهادية.",
+"لأنك بتعرف معنى المشاركة.",
+"لأنك بتعرف تهتم.",
+"لأنك شخص له مكانة خاصة.",
+"لأنك بتعرف تخلّي اليوم أحسن.",
+"لأنك بتحب تحقق أهدافك.",
+"لأنك بتعرف قيمة العيلة.",
+"لأنك بتعرف معنى الأمان.",
+"لأنك بتقدر الناس.",
+"لأنك بتعرف تكون مصدر فرحة.",
+"لأنك عندك أفكار جميلة.",
+"لأنك بتعرف تحلم.",
+"لأنك بتعرف تبدأ من جديد.",
+"لأنك بتعرف معنى الصبر.",
+"لأنك بتعرف قيمة الأيام.",
+"لأنك أنت، بكل تفاصيلك الجميلة."
+
+];
+
+let reasonIndex=0;
+
+function nextReason(){
+
+if(reasonIndex>=reasons.length){
+
+document.getElementById("reasonText").textContent=
+"خلصنا المئة سبب، ولسه في أسباب أكتر بكتير ❤️";
+
+return;
+
+}
+
+reasonIndex++;
+
+document.getElementById("reasonNumber").textContent=
+reasonIndex+" / 100";
+
+document.getElementById("reasonText").textContent=
+reasons[reasonIndex-1];
+
+}
+
+// الأمنيات
+
+function addWish(){
+
+const input=document.getElementById("wishInput");
+const value=input.value.trim();
+
+if(!value)return alert("اكتب أمنيتك الأول ✨");
+
+let wishes=JSON.parse(localStorage.getItem("wishes")||"[]");
+
+wishes.push(value);
+
+localStorage.setItem("wishes",JSON.stringify(wishes));
+
+input.value="";
+
+renderWishes();
+
+}
+
+function renderWishes(){
+
+const wishes=JSON.parse(localStorage.getItem("wishes")||"[]");
+
+document.getElementById("wishList").innerHTML=
+wishes.map(w=>`<div class="item">✨ ${escapeHTML(w)}</div>`).join("");
+
+}
+
+// الذكريات
+
+function addMemory(){
+
+const title=document.getElementById("memoryTitle").value.trim();
+
+const text=document.getElementById("memoryInput").value.trim();
+
+if(!title||!text)return alert("اكتب عنوان وتفاصيل الذكرى");
+
+let memories=JSON.parse(localStorage.getItem("memories")||"[]");
+
+memories.push({
+title:title,
+text:text,
+date:new Date().toLocaleDateString("ar-EG")
+});
+
+localStorage.setItem("memories",JSON.stringify(memories));
+
+document.getElementById("memoryTitle").value="";
+document.getElementById("memoryInput").value="";
+
+renderMemories();
+
+}
+
+function renderMemories(){
+
+const memories=JSON.parse(localStorage.getItem("memories")||"[]");
+
+document.getElementById("memoryList").innerHTML=
+memories.map(m=>`
+<div class="item">
+<strong>❤️ ${escapeHTML(m.title)}</strong>
+<p>${escapeHTML(m.text)}</p>
+<small>${escapeHTML(m.date)}</small>
+</div>
+`).join("");
+
+}
+
+// الرسائل العشوائية
+
+const messages=[
+
+"أتمنى ليكم أيام كلها فرح ونجاح ❤️",
+"وجود أشخاص مميزين في حياتنا نعمة.",
+"خلي دايماً عندكم حلم تسعوا ليه.",
+"كل يوم جديد فرصة لحاجة أجمل.",
+"أتمنى كل أمنياتكم تتحقق.",
+"خليكم دايماً فخورين بنفسكم.",
+"في تفاصيل صغيرة بتصنع أجمل الذكريات.",
+"سنة جديدة وأمل جديد وبدايات أجمل.",
+"شكراً لكل لحظة جميلة.",
+"الأيام الحلوة لسه جاية بإذن الله."
+
+];
+
+function randomMessage(){
+
+const random=Math.floor(Math.random()*messages.length);
+
+document.getElementById("randomMessage").textContent=messages[random];
+
+}
+
+// الاختبار
+
+function checkQuiz(answer){
+
+const result=document.getElementById("quizResult");
+
+if(answer==="26/10/2026"){
+
+result.textContent="إجابة صحيحة! ❤️";
+
+}else{
+
+result.textContent="حاول تاني، فكر في تاريخ بداية العداد ✨";
+
+}
+
+}
+
+// المفاجأة
+
+function revealSurprise(){
+
+document.getElementById("surpriseText").textContent=
+"المفاجأة الحقيقية إن السنة الجديدة فيها 365 فرصة جديدة للفرح والنجاح وتحقيق الأحلام. أتمنى تكون كلها أيام جميلة ❤️";
+
+}
+
+// حماية النصوص
+
+function escapeHTML(value){
+
+return String(value).replace(/[&<>"']/g,char=>({
+"&":"&amp;",
+"<":"&lt;",
+">":"&gt;",
+'"':"&quot;",
+"'":"&#039;"
+})[char]);
+
+}
+
+// تحميل البيانات
+
+renderWishes();
+renderMemories();
+
+</script>
+
+</body>
+</html>
