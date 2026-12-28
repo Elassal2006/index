@@ -1,0 +1,1569 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>آية 💗 عبدالرحمن | خزينة الذكريات والألعاب</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Reem+Kufi:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        romantic: {
+                            50: '#fff1f2', 100: '#ffe4e6', 200: '#fecdd3', 300: '#fda4af',
+                            400: '#fb7185', 500: '#f43f5e', 600: '#e11d48', 700: '#be123c',
+                            800: '#9f1239', 900: '#881337',
+                        }
+                    },
+                    fontFamily: {
+                        kufi: ['"Reem Kufi"', 'sans-serif'],
+                        amiri: ['"Amiri"', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Reem Kufi', sans-serif;
+            background: linear-gradient(135deg, #090d16 0%, #240712 50%, #0f172a 100%);
+            min-height: 100vh;
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.06);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, #fda4af 0%, #f43f5e 50%, #fef08a 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .heart-particle {
+            position: fixed;
+            pointer-events: none;
+            opacity: 0.6;
+            animation: floatUp 9s linear infinite;
+            z-index: 0;
+        }
+
+        @keyframes floatUp {
+            0% { transform: translateY(100vh) scale(0.3) rotate(0deg); opacity: 0; }
+            20% { opacity: 0.7; }
+            100% { transform: translateY(-10vh) scale(1.2) rotate(360deg); opacity: 0; }
+        }
+
+        /* شاشة الترحيب بعد كلمة المرور فقط */
+        #introOverlay {
+            position: fixed;
+            inset: 0;
+            z-index: 60;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: radial-gradient(circle at center, rgba(136, 19, 55, 0.4), rgba(9, 13, 22, 0.96) 72%);
+            backdrop-filter: blur(12px);
+            transition: opacity 0.7s ease, visibility 0.7s ease;
+        }
+        #introOverlay.hidden {
+            display: none;
+        }
+        #introOverlay.fade-out {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .names-cycle {
+            animation: namesFadeCycle 4.2s ease-in-out infinite;
+        }
+        @keyframes namesFadeCycle {
+            0%   { opacity: 0; transform: translateY(14px) scale(0.95); filter: blur(4px); }
+            20%  { opacity: 1; transform: translateY(0) scale(1); filter: blur(0); }
+            75%  { opacity: 1; transform: translateY(-2px) scale(1.02); filter: blur(0); }
+            100% { opacity: 0; transform: translateY(-14px) scale(0.96); filter: blur(4px); }
+        }
+
+        .intro-butterfly {
+            position: absolute;
+            font-size: 2.4rem;
+            filter: drop-shadow(0 0 16px rgba(251, 191, 36, 0.95));
+            animation: orbitButterfly 5.5s ease-in-out infinite;
+            pointer-events: none;
+        }
+        @keyframes orbitButterfly {
+            0%   { top: 12%; left: 18%; transform: rotate(-18deg) scaleX(1); }
+            25%  { top: 6%;  left: 76%; transform: rotate(22deg) scaleX(-1); }
+            50%  { top: 72%; left: 82%; transform: rotate(15deg) scaleX(-1); }
+            75%  { top: 78%; left: 14%; transform: rotate(-20deg) scaleX(1); }
+            100% { top: 12%; left: 18%; transform: rotate(-18deg) scaleX(1); }
+        }
+
+        #flyingButterfly {
+            position: fixed;
+            z-index: 40;
+            cursor: pointer;
+            font-size: 2rem;
+            filter: drop-shadow(0 0 12px rgba(251, 191, 36, 0.85));
+            transition: top 2.5s ease-in-out, left 2.5s ease-in-out, transform 0.3s;
+            user-select: none;
+        }
+        #flyingButterfly:hover { transform: scale(1.3); }
+
+        .butterfly-badge {
+            position: fixed;
+            z-index: 41;
+            pointer-events: none;
+            transform: translate(-50%, -135%);
+            font-family: 'Amiri', serif;
+            font-size: 0.95rem;
+            color: #ffe4e6;
+            background: rgba(15, 23, 42, 0.82);
+            border: 1px solid rgba(251, 113, 133, 0.45);
+            padding: 2px 10px;
+            border-radius: 999px;
+            white-space: nowrap;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+            animation: badgePulse 2.8s ease-in-out infinite;
+        }
+        @keyframes badgePulse {
+            0%, 100% { opacity: 0.35; }
+            50%      { opacity: 1; }
+        }
+
+        .letter-a-hero {
+            font-size: 5rem;
+            font-weight: 900;
+            background: linear-gradient(135deg, #fda4af 0%, #f43f5e 50%, #fef08a 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            line-height: 1;
+        }
+
+        .flip-card { perspective: 1000px; height: 220px; cursor: pointer; }
+        .flip-card-inner {
+            position: relative; width: 100%; height: 100%;
+            transition: transform 0.7s; transform-style: preserve-3d;
+        }
+        .flip-card:hover .flip-card-inner, .flip-card.flipped .flip-card-inner { transform: rotateY(180deg); }
+        .flip-card-front, .flip-card-back {
+            position: absolute; width: 100%; height: 100%;
+            backface-visibility: hidden; border-radius: 1rem; overflow: hidden;
+        }
+        .flip-card-back { transform: rotateY(180deg); }
+
+        .scratch-container { position: relative; user-select: none; }
+        .scratch-canvas { position: absolute; top: 0; left: 0; cursor: pointer; touch-action: none; border-radius: 1rem; }
+
+        #wheelCanvas { transition: transform 4s cubic-bezier(0.17, 0.67, 0.12, 0.99); }
+
+        .sky-star {
+            position: absolute;
+            cursor: pointer;
+            transition: transform 0.3s, filter 0.3s;
+            animation: twinkle 2.5s infinite alternate;
+        }
+        .sky-star:hover { transform: scale(1.4); filter: drop-shadow(0 0 12px #fef08a); }
+        @keyframes twinkle {
+            0% { opacity: 0.5; transform: scale(0.9); }
+            100% { opacity: 1; transform: scale(1.1); }
+        }
+
+        #catchArena { position: relative; overflow: hidden; user-select: none; }
+        .falling-item {
+            position: absolute;
+            font-size: 1.7rem;
+            cursor: pointer;
+            animation: fallDown 2.8s linear forwards;
+        }
+        @keyframes fallDown {
+            0% { top: -30px; }
+            100% { top: 260px; }
+        }
+
+        .fingerprint-btn { transition: all 0.3s ease; }
+        .fingerprint-btn:active { transform: scale(0.92); box-shadow: 0 0 35px rgba(244, 63, 94, 0.9); }
+
+        .nav-tab.active {
+            background: linear-gradient(135deg, #e11d48, #f43f5e);
+            color: #fff;
+            border-color: transparent;
+            box-shadow: 0 8px 20px rgba(225, 29, 72, 0.35);
+        }
+
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: rgba(15, 23, 42, 0.6); }
+        ::-webkit-scrollbar-thumb { background: #e11d48; border-radius: 3px; }
+        input[type="datetime-local"]::-webkit-calendar-picker-indicator,
+        input[type="date"]::-webkit-calendar-picker-indicator { filter: invert(1); cursor: pointer; }
+    </style>
+</head>
+<body class="relative flex flex-col justify-between min-h-screen">
+
+    <audio id="bgMusic" src="music.mp3" loop preload="none"></audio>
+    <div id="heartsContainer"></div>
+
+    <!-- 🦋 فراشة الرسائل الطائرة + شارة الاسم -->
+    <div id="flyingButterfly" class="hidden" onclick="catchButterfly()" title="امسكي الفراشة لرسالة مفاجئة!">🦋</div>
+    <div id="butterflyNameTag" class="butterfly-badge hidden">آية 💗 عبدالرحمن</div>
+
+    <div class="relative z-10 w-full max-w-6xl mx-auto px-4 py-6 flex-grow flex flex-col justify-center">
+
+        <!-- ================= 1. LOCK SCREEN + بصمة الدخول ================= -->
+        <div id="lockScreen" class="w-full max-w-md mx-auto">
+            <div class="glass-card rounded-3xl p-8 text-center relative overflow-hidden">
+                <div class="mb-4">
+                    <div class="w-20 h-20 mx-auto rounded-full bg-gradient-to-tr from-romantic-700 to-romantic-400 flex items-center justify-center shadow-lg shadow-romantic-600/50">
+                        <i class="fa-solid fa-lock text-3xl text-white"></i>
+                    </div>
+                </div>
+
+                <h2 class="text-2xl font-bold mb-1">خزينة آية السحرية ❤️</h2>
+                <p class="text-slate-300 text-xs mb-5">اكتبي كلمة السر (1072010) أو اضغطي مطولاً على بصمة القلب</p>
+
+                <div class="mb-4">
+                    <input type="password" id="pinInput" maxlength="10" autofocus
+                        oninput="syncPinInput()"
+                        onkeydown="if(event.key === 'Enter') checkPin()"
+                        class="w-full text-center text-2xl font-bold tracking-[0.4em] bg-black/40 border border-romantic-500/40 rounded-xl py-2.5 text-romantic-300 focus:outline-none focus:border-romantic-400"
+                        placeholder="•••••••">
+                </div>
+
+                <div class="grid grid-cols-3 gap-2.5 max-w-xs mx-auto mb-5">
+                    <button type="button" onclick="appendNum('1')" class="glass-card py-2.5 rounded-xl font-bold text-lg hover:bg-white/20 transition">1</button>
+                    <button type="button" onclick="appendNum('2')" class="glass-card py-2.5 rounded-xl font-bold text-lg hover:bg-white/20 transition">2</button>
+                    <button type="button" onclick="appendNum('3')" class="glass-card py-2.5 rounded-xl font-bold text-lg hover:bg-white/20 transition">3</button>
+                    <button type="button" onclick="appendNum('4')" class="glass-card py-2.5 rounded-xl font-bold text-lg hover:bg-white/20 transition">4</button>
+                    <button type="button" onclick="appendNum('5')" class="glass-card py-2.5 rounded-xl font-bold text-lg hover:bg-white/20 transition">5</button>
+                    <button type="button" onclick="appendNum('6')" class="glass-card py-2.5 rounded-xl font-bold text-lg hover:bg-white/20 transition">6</button>
+                    <button type="button" onclick="appendNum('7')" class="glass-card py-2.5 rounded-xl font-bold text-lg hover:bg-white/20 transition">7</button>
+                    <button type="button" onclick="appendNum('8')" class="glass-card py-2.5 rounded-xl font-bold text-lg hover:bg-white/20 transition">8</button>
+                    <button type="button" onclick="appendNum('9')" class="glass-card py-2.5 rounded-xl font-bold text-lg hover:bg-white/20 transition">9</button>
+                    <button type="button" onclick="clearPin()" class="glass-card py-2.5 rounded-xl font-bold text-xs text-slate-400 hover:bg-white/20 transition">مسح</button>
+                    <button type="button" onclick="appendNum('0')" class="glass-card py-2.5 rounded-xl font-bold text-lg hover:bg-white/20 transition">0</button>
+                    <button type="button" onclick="checkPin()" class="bg-gradient-to-r from-romantic-600 to-romantic-500 py-2.5 rounded-xl font-bold text-white hover:brightness-110 transition">دخول</button>
+                </div>
+
+                <div class="pt-4 border-t border-white/10">
+                    <button type="button" id="fingerprintBtn"
+                        onmousedown="startFingerprint()" onmouseup="cancelFingerprint()" onmouseleave="cancelFingerprint()"
+                        ontouchstart="startFingerprint()" ontouchend="cancelFingerprint()"
+                        class="fingerprint-btn w-16 h-16 mx-auto rounded-full bg-romantic-500/20 border-2 border-romantic-400/50 flex items-center justify-center text-romantic-300 text-3xl hover:bg-romantic-500/30">
+                        <i class="fa-solid fa-fingerprint"></i>
+                    </button>
+                    <p id="fingerprintStatus" class="text-xs text-slate-400 mt-2">اضغطي مطولاً (ثانيتين) على بصمة القلب للدخول</p>
+                </div>
+
+                <p id="errorMsg" class="text-red-400 text-xs mt-2 hidden">كلمة السر غير صحيحة، حاولي مرة أخرى! 💔</p>
+            </div>
+        </div>
+
+        <!-- ================= 2. MAIN APP CONTENT ================= -->
+        <div id="appContent" class="hidden space-y-6">
+
+            <header class="glass-card rounded-3xl p-6 flex flex-col lg:flex-row justify-between items-center gap-4 border border-romantic-500/30">
+                <div class="flex items-center gap-4">
+                    <div class="letter-a-hero">A</div>
+                    <div>
+                        <h1 class="text-2xl sm:text-3xl font-bold gradient-text names-cycle">آية 💗 عبدالرحمن</h1>
+                        <p class="text-slate-300 text-xs sm:text-sm mt-0.5">مع بعض للأبد — استكشفي والعبـي براحتك</p>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap justify-center items-center gap-2">
+                    <button type="button" onclick="playIntroNames()" class="px-3.5 py-2 rounded-xl bg-pink-500/20 hover:bg-pink-500/30 border border-pink-400/40 text-pink-200 font-semibold text-xs sm:text-sm transition flex items-center gap-1.5">
+                        <i class="fa-solid fa-sparkles"></i> عرض الأسماء
+                    </button>
+                    <button type="button" onclick="openThinkingModal()" class="px-3.5 py-2 rounded-xl bg-amber-500/20 hover:bg-amber-500/30 border border-amber-400/40 text-amber-200 font-semibold text-xs sm:text-sm transition flex items-center gap-1.5">
+                        <i class="fa-solid fa-heart-pulse"></i> بفكر فيكي دلوقتي
+                    </button>
+                    <button type="button" onclick="toggleMusic()" class="px-3 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-slate-200 text-xs sm:text-sm transition flex items-center gap-1.5">
+                        <i class="fa-solid fa-music text-romantic-300" id="musicIcon"></i>
+                        <span id="musicLabel">موسيقى</span>
+                    </button>
+                    <button type="button" onclick="toggleMute()" class="p-2 rounded-xl bg-white/10 hover:bg-white/20 text-slate-300 transition">
+                        <i class="fa-solid fa-volume-high" id="muteIcon"></i>
+                    </button>
+                    <button type="button" onclick="lockVault()" class="p-2 rounded-xl bg-white/10 hover:bg-white/20 text-slate-300 transition" title="قفل الخزينة">
+                        <i class="fa-solid fa-right-from-bracket"></i>
+                    </button>
+                </div>
+            </header>
+
+            <nav class="flex flex-wrap justify-center gap-2">
+                <button type="button" onclick="switchTab('tab-heart', this)" class="nav-tab active px-4 py-2.5 rounded-2xl glass-card text-sm font-bold transition flex items-center gap-2">❤️ 100 سبب والبرطمان</button>
+                <button type="button" onclick="switchTab('tab-magic', this)" class="nav-tab px-4 py-2.5 rounded-2xl glass-card text-sm font-bold transition flex items-center gap-2">✨ السماء والغابة والباب</button>
+                <button type="button" onclick="switchTab('tab-games', this)" class="nav-tab px-4 py-2.5 rounded-2xl glass-card text-sm font-bold transition flex items-center gap-2">🎡 مدينة الألعاب والعجلة</button>
+                <button type="button" onclick="switchTab('tab-world', this)" class="nav-tab px-4 py-2.5 rounded-2xl glass-card text-sm font-bold transition flex items-center gap-2">🏡 عالمنا الصغير والكنز</button>
+                <button type="button" onclick="switchTab('tab-vault', this)" class="nav-tab px-4 py-2.5 rounded-2xl glass-card text-sm font-bold transition flex items-center gap-2">🕰️ الذكريات والعداد</button>
+                <button type="button" onclick="switchTab('tab-songs', this)" class="nav-tab px-4 py-2.5 rounded-2xl glass-card text-sm font-bold transition flex items-center gap-2">🎶 أغانينا (14)</button>
+            </nav>
+
+            <!-- TAB 1 -->
+            <div id="tab-heart" class="tab-panel space-y-6">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                    <section class="glass-card rounded-3xl p-6 md:p-8 flex flex-col justify-between text-center border border-romantic-500/30">
+                        <div>
+                            <span class="inline-block px-3 py-1 bg-romantic-500/20 text-romantic-300 rounded-full text-xs font-bold mb-3">100 سبب لتقديري ليكي ❤️</span>
+                            <h2 class="text-2xl font-bold mb-2">السبب رقم <span id="reasonNumber" class="text-romantic-400">1</span> من 100</h2>
+                            <p class="text-slate-400 text-xs mb-6">كل ضغطة بتكشف سبب جديد بيخليني أقدرك وأحب وجودك</p>
+                            <div class="p-6 rounded-2xl bg-black/35 border border-romantic-500/20 min-h-[130px] flex items-center justify-center mb-6">
+                                <p id="reasonText" class="font-amiri text-xl text-romantic-100 leading-relaxed">"لأنك بتفهميني من غير ما أضطر أبرر كل كلمة."</p>
+                            </div>
+                        </div>
+                        <div class="flex justify-center gap-3">
+                            <button type="button" onclick="nextReason()" class="px-6 py-3 rounded-xl bg-gradient-to-r from-romantic-600 to-romantic-500 hover:brightness-110 text-white font-bold text-sm shadow-lg shadow-romantic-600/30 active:scale-95 transition">اكشفي السبب التالي ❤️</button>
+                            <button type="button" onclick="randomReason()" class="px-4 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-slate-200 text-sm font-semibold transition">سبب عشوائي</button>
+                        </div>
+                    </section>
+
+                    <section class="glass-card rounded-3xl p-6 md:p-8 flex flex-col justify-between text-center border border-amber-400/30">
+                        <div>
+                            <span class="inline-block px-3 py-1 bg-amber-500/20 text-amber-200 rounded-full text-xs font-bold mb-3">🫙 برطمان السعادة</span>
+                            <h2 class="text-2xl font-bold mb-2">اسحبي ورقة من البرطمان</h2>
+                            <p class="text-slate-400 text-xs mb-5">مليان ورق صغير فيه مجاملات وذكريات ورسائل سريعة</p>
+                            <div onclick="drawJarNote()" class="cursor-pointer w-36 h-40 mx-auto mb-5 rounded-b-3xl rounded-t-xl bg-gradient-to-b from-amber-200/15 to-amber-500/20 border-2 border-amber-300/40 flex flex-col items-center justify-center relative hover:scale-105 transition shadow-inner">
+                                <div class="w-24 h-3 bg-amber-600/70 rounded-full absolute -top-2"></div>
+                                <div class="flex flex-wrap justify-center gap-1.5 p-3">
+                                    <span class="px-2 py-1 bg-rose-400/80 text-[10px] rounded rotate-12 text-slate-900 font-bold">ورقة</span>
+                                    <span class="px-2 py-1 bg-amber-300/80 text-[10px] rounded -rotate-12 text-slate-900 font-bold">رسالة</span>
+                                    <span class="px-2 py-1 bg-sky-300/80 text-[10px] rounded rotate-6 text-slate-900 font-bold">ذكرى</span>
+                                    <span class="px-2 py-1 bg-emerald-300/80 text-[10px] rounded -rotate-6 text-slate-900 font-bold">مجاملة</span>
+                                </div>
+                                <span class="text-[11px] text-amber-200 mt-1">اضغطي للسحب</span>
+                            </div>
+                            <div id="jarNoteBox" class="p-4 rounded-2xl bg-amber-500/10 border border-amber-400/30 min-h-[80px] flex items-center justify-center">
+                                <p id="jarNoteText" class="font-amiri text-lg text-amber-100">اضغطي على البرطمان عشان تفتحي أول ورقة ✨</p>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <section class="glass-card rounded-3xl p-6 md:p-8 border border-sky-400/25 bg-gradient-to-br from-sky-950/30 via-slate-900/40 to-rose-950/20">
+                    <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-4">
+                        <div>
+                            <h2 class="text-2xl font-bold text-white">لما تكوني زعلانة أو مضغوطة 💙</h2>
+                            <p class="text-slate-300 text-sm">مكان هادي من غير دوشة.. خدي نفس واقري اللي يطمنك</p>
+                        </div>
+                        <button type="button" onclick="nextCalmMessage()" class="px-4 py-2.5 rounded-xl bg-sky-500/20 hover:bg-sky-500/30 border border-sky-300/30 text-sky-100 text-sm font-semibold transition">كلمة تانية تطمنك</button>
+                    </div>
+                    <div class="p-5 rounded-2xl bg-black/30 border border-white/10">
+                        <p id="calmMainMessage" class="font-amiri text-xl text-sky-100 leading-relaxed">"مش محتاجة تشرحي أو تبرري أي حاجة دلوقتي.. خدي وقتك بالكامل، وأنا موجود في صفك زي ما أنا دايماً."</p>
+                    </div>
+                </section>
+            </div>
+
+            <!-- TAB 2 -->
+            <div id="tab-magic" class="tab-panel hidden space-y-6">
+                <section class="glass-card rounded-3xl p-6 md:p-8 border border-indigo-400/30">
+                    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 mb-4">
+                        <div>
+                            <h2 class="text-2xl font-bold text-amber-200">✨ سماء الأمنيات ونجمة باسمك</h2>
+                            <p class="text-slate-300 text-xs sm:text-sm">اضغطي على النجمة الكبيرة اللي باسمك أو أي نجمة تانية في السماء</p>
+                        </div>
+                        <span class="text-xs text-indigo-300 bg-indigo-500/20 px-3 py-1 rounded-full">اضغطي على النجوم</span>
+                    </div>
+                    <div class="relative w-full h-72 rounded-2xl bg-gradient-to-b from-[#050814] via-[#0c1433] to-[#1e1b4b] border border-indigo-400/25 overflow-hidden p-4">
+                        <div onclick="showStarWish('aya')" class="sky-star flex flex-col items-center" style="top: 22%; left: 46%;">
+                            <span class="text-4xl drop-shadow-[0_0_15px_rgba(250,204,21,0.9)]">🌟</span>
+                            <span class="text-xs font-bold text-amber-300 bg-black/60 px-2 py-0.5 rounded-full mt-1">نجمة آية</span>
+                        </div>
+                        <div onclick="showStarWish(0)" class="sky-star text-2xl" style="top: 18%; left: 18%;">⭐</div>
+                        <div onclick="showStarWish(1)" class="sky-star text-xl" style="top: 62%; left: 22%;">✨</div>
+                        <div onclick="showStarWish(2)" class="sky-star text-2xl" style="top: 25%; left: 78%;">⭐</div>
+                        <div onclick="showStarWish(3)" class="sky-star text-xl" style="top: 68%; left: 72%;">✨</div>
+                        <div onclick="showStarWish(4)" class="sky-star text-2xl" style="top: 72%; left: 48%;">⭐</div>
+                        <div onclick="showStarWish(5)" class="sky-star text-lg" style="top: 42%; left: 12%;">✨</div>
+                        <div onclick="showStarWish(6)" class="sky-star text-lg" style="top: 45%; left: 85%;">✨</div>
+                        <div id="starWishDisplay" class="absolute bottom-3 left-3 right-3 bg-black/70 backdrop-blur-md border border-amber-400/30 rounded-xl p-3 text-center">
+                            <p id="starWishText" class="font-amiri text-base sm:text-lg text-amber-100">اضغطي على "نجمة آية" أو أي نجمة في السماء ✨</p>
+                        </div>
+                    </div>
+                </section>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                    <section class="glass-card rounded-3xl p-6 md:p-8 text-center border border-purple-400/30">
+                        <h2 class="text-2xl font-bold mb-1">🚪 الباب المجهول</h2>
+                        <p class="text-slate-300 text-xs mb-5">كل يوم يفتح على رسالة أو تحدي أو ذكرى مختلفة حسب تاريخ النهاردة</p>
+                        <div id="mysteryDoor" onclick="openMysteryDoor()" class="cursor-pointer w-40 h-52 mx-auto rounded-t-full bg-gradient-to-b from-purple-800/60 to-slate-900 border-2 border-purple-400/50 flex flex-col items-center justify-center hover:scale-105 transition shadow-xl relative">
+                            <span class="text-5xl font-bold text-purple-200">?</span>
+                            <span class="w-3 h-3 rounded-full bg-amber-400 absolute left-4 top-1/2"></span>
+                            <span class="text-xs text-purple-200 mt-3">اضغطي لفتح باب النهاردة</span>
+                        </div>
+                        <div id="doorResultBox" class="hidden mt-5 p-4 rounded-2xl bg-purple-500/15 border border-purple-400/30">
+                            <span id="doorDayBadge" class="text-xs text-purple-300 font-bold block mb-1"></span>
+                            <p id="doorContentText" class="font-amiri text-lg text-white"></p>
+                        </div>
+                    </section>
+
+                    <section class="glass-card rounded-3xl p-6 md:p-8 border border-emerald-400/30">
+                        <div class="flex justify-between items-center mb-3">
+                            <div>
+                                <h2 class="text-2xl font-bold text-emerald-300">🌲 الغابة السحرية</h2>
+                                <p class="text-slate-300 text-xs">اضغطي على الأشجار والزهور لاستكشاف الرسائل والهدايا المخفية</p>
+                            </div>
+                            <span id="forestCounter" class="text-xs bg-emerald-500/20 text-emerald-200 px-3 py-1 rounded-full">0 / 6</span>
+                        </div>
+                        <div class="grid grid-cols-3 gap-3 my-4">
+                            <button type="button" onclick="exploreForest(0, this)" class="p-4 rounded-2xl bg-emerald-950/50 border border-emerald-500/30 hover:bg-emerald-900/50 transition text-center"><span class="text-3xl block mb-1">🌳</span><span class="text-xs text-emerald-200">شجرة البلوط</span></button>
+                            <button type="button" onclick="exploreForest(1, this)" class="p-4 rounded-2xl bg-emerald-950/50 border border-emerald-500/30 hover:bg-emerald-900/50 transition text-center"><span class="text-3xl block mb-1">🌸</span><span class="text-xs text-emerald-200">زهرة القمر</span></button>
+                            <button type="button" onclick="exploreForest(2, this)" class="p-4 rounded-2xl bg-emerald-950/50 border border-emerald-500/30 hover:bg-emerald-900/50 transition text-center"><span class="text-3xl block mb-1">🍄</span><span class="text-xs text-emerald-200">الكوخ الصغير</span></button>
+                            <button type="button" onclick="exploreForest(3, this)" class="p-4 rounded-2xl bg-emerald-950/50 border border-emerald-500/30 hover:bg-emerald-900/50 transition text-center"><span class="text-3xl block mb-1">🌊</span><span class="text-xs text-emerald-200">نبع الأمنيات</span></button>
+                            <button type="button" onclick="exploreForest(4, this)" class="p-4 rounded-2xl bg-emerald-950/50 border border-emerald-500/30 hover:bg-emerald-900/50 transition text-center"><span class="text-3xl block mb-1">🦉</span><span class="text-xs text-emerald-200">حارس الغابة</span></button>
+                            <button type="button" onclick="exploreForest(5, this)" class="p-4 rounded-2xl bg-emerald-950/50 border border-emerald-500/30 hover:bg-emerald-900/50 transition text-center"><span class="text-3xl block mb-1">🎁</span><span class="text-xs text-emerald-200">صندوق مخفي</span></button>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-black/35 border border-emerald-400/25 text-center min-h-[75px] flex items-center justify-center">
+                            <p id="forestResult" class="font-amiri text-base text-emerald-100">اختاري أي مكان في الغابة عشان تكتشفي اللي مستخبي فيه 🌿</p>
+                        </div>
+                    </section>
+                </div>
+            </div>
+
+            <!-- TAB 3 -->
+            <div id="tab-games" class="tab-panel hidden space-y-6">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                    <section class="glass-card rounded-3xl p-6 md:p-8 text-center border border-amber-400/30">
+                        <h2 class="text-2xl font-bold mb-1">🎡 عجلة الحظ والمفاجآت</h2>
+                        <p class="text-slate-300 text-xs mb-4">لفي العجلة وشوفي هيطلع لك إيه النهاردة</p>
+                        <div class="relative w-64 h-64 mx-auto mb-4">
+                            <div class="absolute -top-3 left-1/2 -translate-x-1/2 z-20 text-amber-300 text-2xl drop-shadow">▼</div>
+                            <canvas id="wheelCanvas" width="256" height="256" class="rounded-full border-4 border-amber-400/50 shadow-xl"></canvas>
+                        </div>
+                        <button type="button" onclick="spinWheel()" id="spinBtn" class="px-6 py-2.5 rounded-xl bg-gradient-to-r from-amber-500 to-romantic-500 text-white font-bold text-sm shadow-lg hover:brightness-110 transition">لفي العجلة 🎲</button>
+                        <div id="wheelResultBox" class="mt-4 p-3.5 rounded-xl bg-black/35 border border-amber-400/30 min-h-[60px] flex items-center justify-center">
+                            <p id="wheelResultText" class="font-amiri text-base text-amber-100">اضغطي على الزر لتدوير العجلة ✨</p>
+                        </div>
+                    </section>
+
+                    <section class="glass-card rounded-3xl p-6 md:p-8 text-center border border-romantic-500/30">
+                        <div class="flex justify-between items-center mb-2">
+                            <h2 class="text-2xl font-bold">🧩 لعبة تركيب الصورة</h2>
+                            <button type="button" onclick="shufflePuzzle()" class="text-xs bg-white/10 hover:bg-white/20 px-3 py-1.5 rounded-lg">لخبطة 🔄</button>
+                        </div>
+                        <p class="text-slate-300 text-xs mb-4">اضغطي على قطعتين عشان تبدلي مكانهم وترجعي الصورة كاملة</p>
+                        <div id="puzzleGrid" class="grid grid-cols-3 gap-1 w-64 h-64 mx-auto bg-black/40 p-1.5 rounded-2xl border border-white/15"></div>
+                        <p id="puzzleStatus" class="text-sm text-romantic-300 font-bold mt-4">رتبي القطع عشان تظهر المفاجأة!</p>
+                    </section>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                    <section class="glass-card rounded-3xl p-6 md:p-8 text-center border border-pink-400/30">
+                        <div class="flex justify-between items-center mb-3">
+                            <h2 class="text-xl font-bold">🎮 اجمعي القلوب والنجوم</h2>
+                            <div class="flex gap-3 text-xs font-bold">
+                                <span class="bg-romantic-500/20 text-romantic-300 px-3 py-1 rounded-full">النقاط: <span id="catchScore">0</span></span>
+                                <span class="bg-amber-500/20 text-amber-200 px-3 py-1 rounded-full">الوقت: <span id="catchTime">20</span>ث</span>
+                            </div>
+                        </div>
+                        <div id="catchArena" class="w-full h-60 rounded-2xl bg-black/40 border border-white/10 flex items-center justify-center">
+                            <button type="button" id="startCatchBtn" onclick="startCatchGame()" class="px-6 py-3 rounded-xl bg-romantic-600 hover:bg-romantic-500 text-white font-bold text-sm shadow-lg">ابدئي اللعب ❤️</button>
+                        </div>
+                    </section>
+
+                    <section class="glass-card rounded-3xl p-6 md:p-8 border border-cyan-400/30">
+                        <div class="flex justify-between items-center mb-3">
+                            <h2 class="text-xl font-bold">🧠 مين يعرف التاني أكتر؟</h2>
+                            <span id="quizScoreBadge" class="text-xs bg-cyan-500/20 text-cyan-200 px-3 py-1 rounded-full">النتيجة: 0 / 5</span>
+                        </div>
+                        <div id="quizContainer">
+                            <p id="quizQuestion" class="font-bold text-base text-white mb-4"></p>
+                            <div id="quizOptions" class="space-y-2.5"></div>
+                            <p id="quizFeedback" class="text-xs mt-3 font-semibold"></p>
+                        </div>
+                    </section>
+                </div>
+            </div>
+
+            <!-- TAB 4 -->
+            <div id="tab-world" class="tab-panel hidden space-y-6">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                    <section class="glass-card rounded-3xl p-6 md:p-8 border border-amber-300/30">
+                        <div class="flex justify-between items-center mb-3">
+                            <div>
+                                <h2 class="text-2xl font-bold">🏡 عالمنا الصغير</h2>
+                                <p class="text-slate-300 text-xs">اعتني بالشخصية واجمعي قلوب عشان تفتحي ديكورات وهدايا للبيت</p>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-romantic-500/20 text-romantic-300 text-xs font-bold">❤️ <span id="petLovePoints">30</span> نقطة</span>
+                        </div>
+                        <div id="miniWorldRoom" class="w-full h-56 rounded-2xl bg-gradient-to-b from-indigo-950/70 to-amber-950/40 border border-white/15 relative flex flex-col items-center justify-center p-4 mb-4 overflow-hidden">
+                            <div id="roomDecorDisplay" class="flex gap-4 text-2xl mb-2"></div>
+                            <div id="petAvatar" class="text-6xl transition-transform duration-300">🧸</div>
+                            <p id="petMoodText" class="text-xs text-amber-200 mt-2 bg-black/40 px-3 py-1 rounded-full">مبسوط بوجودك يا آية! ❤️</p>
+                        </div>
+                        <div class="grid grid-cols-3 gap-2 mb-4">
+                            <button type="button" onclick="carePet('feed')" class="py-2 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-bold">🍓 أكّليه (+10)</button>
+                            <button type="button" onclick="carePet('play')" class="py-2 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-bold">🎈 العبي معاه (+10)</button>
+                            <button type="button" onclick="carePet('hug')" class="py-2 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-bold">🤗 طبطبي عليه (+15)</button>
+                        </div>
+                        <p class="text-xs text-slate-300 font-bold mb-2">افتحي ديكورات وهدايا لغرفتنا:</p>
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+                            <button type="button" onclick="buyDecor('🪴', 'نبتة حب', 20, this)" class="p-2 rounded-xl bg-black/30 border border-white/10 hover:border-amber-400/50 text-xs">🪴 نبتة (20❤️)</button>
+                            <button type="button" onclick="buyDecor('🛋️', 'ركن دافي', 30, this)" class="p-2 rounded-xl bg-black/30 border border-white/10 hover:border-amber-400/50 text-xs">🛋️ ركن (30❤️)</button>
+                            <button type="button" onclick="buyDecor('🖼️', 'برواز صورنا', 40, this)" class="p-2 rounded-xl bg-black/30 border border-white/10 hover:border-amber-400/50 text-xs">🖼️ برواز (40❤️)</button>
+                            <button type="button" onclick="buyDecor('👑', 'تاج الأميرة', 50, this)" class="p-2 rounded-xl bg-black/30 border border-white/10 hover:border-amber-400/50 text-xs">👑 تاج (50❤️)</button>
+                        </div>
+                    </section>
+
+                    <section class="glass-card rounded-3xl p-6 md:p-8 border border-amber-500/30">
+                        <h2 class="text-2xl font-bold mb-1">🗺️ خريطة الكنز</h2>
+                        <p class="text-slate-300 text-xs mb-5">افتحي كل مرحلة بالترتيب لحد ما توصلي لصندوق الكنز الكبير</p>
+                        <div class="space-y-3" id="treasureSteps">
+                            <div id="step-0" class="p-4 rounded-2xl bg-amber-500/15 border border-amber-400/40 flex justify-between items-center">
+                                <div><h4 class="font-bold text-sm text-amber-200">المرحلة 1: بداية الطريق 🧭</h4><p class="text-xs text-slate-300 mt-0.5">مفتوحة الآن — اضغطي لاكتشاف أول مفتاح</p></div>
+                                <button type="button" onclick="unlockTreasureStep(0)" class="px-3.5 py-2 rounded-xl bg-amber-500 text-slate-950 font-bold text-xs">افتحي</button>
+                            </div>
+                            <div id="step-1" class="p-4 rounded-2xl bg-white/5 border border-white/10 opacity-60 flex justify-between items-center">
+                                <div><h4 class="font-bold text-sm text-slate-200">المرحلة 2: جزيرة الذكريات 🏝️</h4><p class="text-xs text-slate-400 mt-0.5">تفتح بعد المرحلة الأولى</p></div>
+                                <button type="button" id="btn-step-1" disabled onclick="unlockTreasureStep(1)" class="px-3.5 py-2 rounded-xl bg-white/10 text-slate-400 font-bold text-xs">مقفولة 🔒</button>
+                            </div>
+                            <div id="step-2" class="p-4 rounded-2xl bg-white/5 border border-white/10 opacity-60 flex justify-between items-center">
+                                <div><h4 class="font-bold text-sm text-slate-200">المرحلة 3: جسر الوعد 🌉</h4><p class="text-xs text-slate-400 mt-0.5">تفتح بعد المرحلة الثانية</p></div>
+                                <button type="button" id="btn-step-2" disabled onclick="unlockTreasureStep(2)" class="px-3.5 py-2 rounded-xl bg-white/10 text-slate-400 font-bold text-xs">مقفولة 🔒</button>
+                            </div>
+                            <div id="step-3" class="p-4 rounded-2xl bg-white/5 border border-white/10 opacity-60 flex justify-between items-center">
+                                <div><h4 class="font-bold text-sm text-slate-200">المرحلة 4: الكنز الكبير 💎</h4><p class="text-xs text-slate-400 mt-0.5">المفاجأة النهائية</p></div>
+                                <button type="button" id="btn-step-3" disabled onclick="unlockTreasureStep(3)" class="px-3.5 py-2 rounded-xl bg-white/10 text-slate-400 font-bold text-xs">مقفولة 🔒</button>
+                            </div>
+                        </div>
+                        <div id="treasureMessageBox" class="mt-4 p-4 rounded-2xl bg-black/40 border border-amber-400/30 text-center">
+                            <p id="treasureMessageText" class="font-amiri text-base text-amber-100">ابدئي بالمرحلة الأولى عشان تجمعي المفاتيح 🗝️</p>
+                        </div>
+                    </section>
+                </div>
+            </div>
+
+            <!-- TAB 5 -->
+            <div id="tab-vault" class="tab-panel hidden space-y-6">
+                <section class="glass-card rounded-3xl p-6 md:p-8 text-center">
+                    <h2 class="text-2xl font-bold gradient-text mb-1">⏳ عداد الزمن المستمر لحبنا</h2>
+                    <p class="text-slate-300 text-xs mb-4">يحسب تلقائياً من 31/7/2025 (ويمكنك تعديل التاريخ من هنا)</p>
+
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-3 max-w-md mx-auto mb-5">
+                        <input type="datetime-local" id="startDate" value="2025-07-31T00:00" class="w-full bg-black/40 border border-romantic-500/30 rounded-xl px-4 py-2.5 text-white text-sm">
+                        <button type="button" onclick="startCounter()" class="w-full sm:w-auto whitespace-nowrap bg-gradient-to-r from-romantic-600 to-romantic-500 text-white px-6 py-2.5 rounded-xl font-bold text-sm">تحديث الحساب</button>
+                    </div>
+
+                    <div class="grid grid-cols-3 sm:grid-cols-6 gap-2.5">
+                        <div class="bg-white/5 border border-white/10 rounded-2xl p-3"><span class="text-2xl font-extrabold text-romantic-300 block" id="years">0</span><span class="text-xs text-slate-300">السنين</span></div>
+                        <div class="bg-white/5 border border-white/10 rounded-2xl p-3"><span class="text-2xl font-extrabold text-romantic-300 block" id="months">0</span><span class="text-xs text-slate-300">الشهور</span></div>
+                        <div class="bg-white/5 border border-white/10 rounded-2xl p-3"><span class="text-2xl font-extrabold text-romantic-300 block" id="days">0</span><span class="text-xs text-slate-300">الأيام</span></div>
+                        <div class="bg-white/5 border border-white/10 rounded-2xl p-3"><span class="text-2xl font-extrabold text-romantic-300 block" id="hours">0</span><span class="text-xs text-slate-300">الساعات</span></div>
+                        <div class="bg-white/5 border border-white/10 rounded-2xl p-3"><span class="text-2xl font-extrabold text-romantic-300 block" id="minutes">0</span><span class="text-xs text-slate-300">الدقائق</span></div>
+                        <div class="bg-white/5 border border-white/10 rounded-2xl p-3"><span class="text-2xl font-extrabold text-romantic-400 block" id="seconds">0</span><span class="text-xs text-slate-300">الثواني</span></div>
+                    </div>
+                    <p id="message" class="text-romantic-300 text-xs font-semibold mt-4">يحسب تلقائياً من 31/7/2025 ❤️</p>
+                </section>
+
+                <section class="glass-card rounded-3xl p-6 text-center">
+                    <h2 class="text-xl font-bold mb-2">✨ خربشي الكارت واكتشفي السر</h2>
+                    <div class="scratch-container w-full max-w-md h-52 mx-auto rounded-2xl overflow-hidden border-2 border-romantic-500/30">
+                        <div class="w-full h-full bg-gradient-to-br from-romantic-900 via-rose-950 to-slate-900 p-5 flex flex-col justify-center items-center text-center">
+                            <i class="fa-solid fa-crown text-amber-400 text-3xl mb-2"></i>
+                            <h3 class="text-lg font-bold text-white mb-1 font-amiri">"أنتِ يا آية أجمل اختيار واكتفاء في حياتي"</h3>
+                            <p class="text-romantic-200 text-xs font-amiri">كل يوم معاكي هو بداية لقصة جديدة أحب أعيشها للأبد! ❤️</p>
+                        </div>
+                        <canvas id="scratchCanvas" class="scratch-canvas w-full h-full"></canvas>
+                    </div>
+                    <button type="button" onclick="initScratchCard()" class="mt-3 text-xs text-slate-400 hover:text-romantic-300 underline">إعادة تغطية الكارت 🔄</button>
+                </section>
+
+                <section class="glass-card rounded-3xl p-6">
+                    <div class="flex justify-between items-center mb-4">
+                        <h2 class="text-xl font-bold">📦 كبسولة الزمن</h2>
+                        <button type="button" onclick="openCapsuleModal()" class="bg-amber-500/20 border border-amber-400/40 text-amber-200 px-3.5 py-2 rounded-xl text-xs font-bold">+ كبسولة جديدة</button>
+                    </div>
+                    <div id="capsulesGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+                </section>
+
+                <section class="glass-card rounded-3xl p-6">
+                    <h2 class="text-xl font-bold mb-4">🔄 بطاقات ذكريات قابلة للقلب</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                        <div class="flip-card" onclick="this.classList.toggle('flipped')">
+                            <div class="flip-card-inner">
+                                <div class="flip-card-front glass-card p-5 flex flex-col justify-center items-center text-center bg-gradient-to-br from-romantic-900/50 to-slate-900">
+                                    <i class="fa-solid fa-heart text-3xl text-romantic-400 mb-2"></i>
+                                    <h4 class="font-bold">بداية الحكاية</h4>
+                                    <span class="text-xs text-slate-400 mt-1">اضغطي للقلب</span>
+                                </div>
+                                <div class="flip-card-back glass-card p-5 flex flex-col justify-center text-center bg-rose-950">
+                                    <p class="font-amiri text-sm">"من أول لحظة حسيت إن وجودك في حياتي ليه معنى مختلف تماماً."</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flip-card" onclick="this.classList.toggle('flipped')">
+                            <div class="flip-card-inner">
+                                <div class="flip-card-front glass-card p-5 flex flex-col justify-center items-center text-center bg-gradient-to-br from-romantic-900/50 to-slate-900">
+                                    <i class="fa-solid fa-face-grin-hearts text-3xl text-amber-300 mb-2"></i>
+                                    <h4 class="font-bold">أحلى ضحكة</h4>
+                                    <span class="text-xs text-slate-400 mt-1">اضغطي للقلب</span>
+                                </div>
+                                <div class="flip-card-back glass-card p-5 flex flex-col justify-center text-center bg-rose-950">
+                                    <p class="font-amiri text-sm">"ضحكتك بتغير مود اليوم كله في ثانية، وبتخلي أي تعب يروح."</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flip-card" onclick="this.classList.toggle('flipped')">
+                            <div class="flip-card-inner">
+                                <div class="flip-card-front glass-card p-5 flex flex-col justify-center items-center text-center bg-gradient-to-br from-romantic-900/50 to-slate-900">
+                                    <i class="fa-solid fa-star text-3xl text-romantic-400 mb-2"></i>
+                                    <h4 class="font-bold">وعد الأيام</h4>
+                                    <span class="text-xs text-slate-400 mt-1">اضغطي للقلب</span>
+                                </div>
+                                <div class="flip-card-back glass-card p-5 flex flex-col justify-center text-center bg-rose-950">
+                                    <p class="font-amiri text-sm">"مكانك ثابت في قلبي مهما عدت أيام أو اتغيرت ظروف."</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="glass-card rounded-3xl p-6">
+                    <div class="flex justify-between items-center mb-4">
+                        <h2 class="text-xl font-bold">🖼️ ألبوم صورنا</h2>
+                        <label class="cursor-pointer bg-romantic-600 text-white px-3.5 py-2 rounded-xl text-xs font-bold">
+                            + إضافة صورة
+                            <input type="file" accept="image/*" class="hidden" onchange="addNewPhoto(event)">
+                        </label>
+                    </div>
+                    <div id="galleryGrid" class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                        <div class="glass-card rounded-2xl overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?q=80&w=600&auto=format&fit=crop" class="w-full h-44 object-cover">
+                            <div class="p-3"><h4 class="font-bold text-sm">أول لقاء بيننا ❤️</h4></div>
+                        </div>
+                        <div class="glass-card rounded-2xl overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?q=80&w=600&auto=format&fit=crop" class="w-full h-44 object-cover">
+                            <div class="p-3"><h4 class="font-bold text-sm">ابتسامتكِ يا آية ✨</h4></div>
+                        </div>
+                        <div class="glass-card rounded-2xl overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?q=80&w=600&auto=format&fit=crop" class="w-full h-44 object-cover">
+                            <div class="p-3"><h4 class="font-bold text-sm">رحلتنا المميزة 🌟</h4></div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- TAB 6: مكتبة الأغاني (14 أغنية MPEG / MP4) -->
+            <div id="tab-songs" class="tab-panel hidden space-y-6">
+                <section class="glass-card rounded-3xl p-6 md:p-8 border border-rose-400/30">
+                    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 mb-5">
+                        <div>
+                            <h2 class="text-2xl font-bold gradient-text">🎶 أغانينا الخاصة (14 أغنية)</h2>
+                            <p class="text-slate-300 text-xs sm:text-sm mt-1">قائمة مدمجة تدعم ملفات <span class="text-rose-300 font-semibold">MPEG</span> و <span class="text-amber-300 font-semibold">MP4</span></p>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <button type="button" onclick="toggleShuffleSongs()" id="shuffleSongsBtn" class="px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-bold transition">🔀 عشوائي</button>
+                            <button type="button" onclick="toggleRepeatSong()" id="repeatSongBtn" class="px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-bold transition">🔁 تكرار</button>
+                        </div>
+                    </div>
+
+                    <div class="p-5 rounded-2xl bg-black/40 border border-white/10 space-y-4 mb-6">
+                        <div class="flex flex-col md:flex-row items-center gap-5">
+                            <div class="w-full md:w-56 h-36 rounded-2xl overflow-hidden bg-slate-900 border border-rose-500/30 flex items-center justify-center relative shrink-0">
+                                <video id="songVideoPreview" class="w-full h-full object-cover hidden" playsinline></video>
+                                <div id="songAudioCover" class="flex flex-col items-center justify-center text-center p-3">
+                                    <i class="fa-solid fa-compact-disc text-4xl text-rose-400 animate-spin mb-2" style="animation-duration: 7s;"></i>
+                                    <span class="text-xs text-slate-300">مقطع صوتي</span>
+                                </div>
+                            </div>
+
+                            <div class="flex-1 w-full text-center md:text-right space-y-2">
+                                <span id="songTrackBadge" class="inline-block text-xs px-3 py-0.5 rounded-full bg-rose-500/20 text-rose-200 font-bold">أغنية 1 من 14</span>
+                                <h3 id="currentSongTitle" class="text-xl font-bold text-white">اختاري أغنية للتشغيل</h3>
+                                <p id="currentSongMeta" class="text-xs text-slate-400" dir="ltr">songs/song1.mp4</p>
+
+                                <div class="pt-2">
+                                    <input type="range" id="songSeekBar" value="0" min="0" max="100" step="0.1" oninput="seekSong(this.value)" class="w-full accent-rose-500 cursor-pointer">
+                                    <div class="flex justify-between text-[11px] text-slate-400" dir="ltr">
+                                        <span id="songCurrentTime">00:00</span>
+                                        <span id="songDuration">00:00</span>
+                                    </div>
+                                </div>
+
+                                <div class="flex flex-wrap justify-center md:justify-start items-center gap-2.5 pt-1">
+                                    <button type="button" onclick="prevSong()" class="px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-sm font-bold transition"><i class="fa-solid fa-backward-step"></i></button>
+                                    <button type="button" onclick="togglePlayCurrentSong()" id="mainSongPlayBtn" class="px-6 py-2 rounded-xl bg-gradient-to-r from-rose-600 to-pink-500 hover:brightness-110 text-white text-sm font-bold shadow-lg transition flex items-center gap-2">
+                                        <i class="fa-solid fa-play" id="mainSongPlayIcon"></i>
+                                        <span id="mainSongPlayLabel">تشغيل</span>
+                                    </button>
+                                    <button type="button" onclick="nextSong()" class="px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-sm font-bold transition"><i class="fa-solid fa-forward-step"></i></button>
+                                    <div class="flex items-center gap-1.5 bg-white/5 px-3 py-1.5 rounded-xl border border-white/10">
+                                        <i class="fa-solid fa-volume-high text-xs text-rose-300"></i>
+                                        <input type="range" min="0" max="1" step="0.05" value="0.85" oninput="setSongsVolume(this.value)" class="w-20 accent-rose-500 cursor-pointer">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="songsListGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3"></div>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODALS -->
+    <div id="butterflyModal" class="fixed inset-0 bg-black/80 backdrop-blur-md z-50 hidden flex items-center justify-center p-4">
+        <div class="glass-card rounded-3xl p-7 max-w-md text-center border-2 border-amber-400/50">
+            <div class="text-5xl mb-3">🦋</div>
+            <h3 class="text-xl font-bold text-amber-300 mb-2">مسكتي فراشة الرسائل!</h3>
+            <p id="butterflyMsgText" class="font-amiri text-lg text-white mb-5 leading-relaxed"></p>
+            <button type="button" onclick="document.getElementById('butterflyModal').classList.add('hidden')" class="px-6 py-2 rounded-xl bg-amber-500 text-slate-950 font-bold text-sm">حفظتها في قلبي ❤️</button>
+        </div>
+    </div>
+
+    <div id="thinkingModal" class="fixed inset-0 bg-black/80 backdrop-blur-md z-50 hidden flex items-center justify-center p-4">
+        <div class="glass-card rounded-3xl p-7 max-w-md text-center border-2 border-amber-400/40">
+            <div class="text-4xl text-amber-300 mb-3"><i class="fa-solid fa-heart-pulse"></i></div>
+            <h3 class="text-xl font-bold text-amber-200 mb-2">بفكر فيكي دلوقتي ❤️</h3>
+            <p id="thinkingText" class="font-amiri text-lg text-slate-100 mb-5 leading-relaxed"></p>
+            <div class="flex justify-center gap-3">
+                <button type="button" onclick="nextThinkingText()" class="px-4 py-2 rounded-xl bg-white/10 text-sm">كلمة تانية</button>
+                <button type="button" onclick="document.getElementById('thinkingModal').classList.add('hidden')" class="px-5 py-2 rounded-xl bg-romantic-600 text-white font-bold text-sm">وصلت ❤️</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="capsuleModal" class="fixed inset-0 bg-black/75 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+        <div class="glass-card rounded-3xl p-6 w-full max-w-md">
+            <h3 class="text-lg font-bold mb-3">📦 إضافة كبسولة زمنية</h3>
+            <input type="text" id="capsuleTitle" placeholder="عنوان الكبسولة" class="w-full bg-black/40 border border-white/10 rounded-xl px-4 py-2 text-white mb-2.5 text-sm">
+            <input type="date" id="capsuleDate" class="w-full bg-black/40 border border-white/10 rounded-xl px-4 py-2 text-white mb-2.5 text-sm">
+            <textarea id="capsuleMessage" rows="3" placeholder="الرسالة..." class="w-full bg-black/40 border border-white/10 rounded-xl px-4 py-2 text-white mb-4 text-sm"></textarea>
+            <div class="flex justify-end gap-2">
+                <button type="button" onclick="document.getElementById('capsuleModal').classList.add('hidden')" class="px-4 py-2 rounded-xl bg-white/10 text-xs">إلغاء</button>
+                <button type="button" onclick="saveCapsule()" class="px-4 py-2 rounded-xl bg-amber-600 text-white font-bold text-xs">حفظ</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- شاشة الترحيب بالأسماء والفراشة (تظهر بعد كلمة المرور فقط) -->
+    <div id="introOverlay" class="hidden" onclick="dismissIntro()">
+        <div class="relative w-full max-w-xl h-80 flex items-center justify-center px-6 text-center select-none">
+            <div class="intro-butterfly">🦋</div>
+            <div class="names-cycle space-y-3">
+                <div class="font-amiri text-4xl sm:text-6xl font-bold text-white drop-shadow-[0_0_25px_rgba(244,63,94,0.8)]">
+                    آية <span class="text-pink-400">💗</span> عبدالرحمن
+                </div>
+                <p class="text-lg sm:text-2xl font-bold gradient-text tracking-wide">مع بعض للأبد</p>
+                <p class="text-xs text-slate-300/80 pt-2">اضغطي في أي مكان للدخول فوراً</p>
+            </div>
+        </div>
+    </div>
+
+    <footer class="relative z-10 text-center py-4 text-xs text-slate-500">
+        آية 💗 عبدالرحمن — مع بعض للأبد
+    </footer>
+
+    <script>
+        const CORRECT_PIN = "1072010";
+        let currentPin = "";
+        let isUnlocked = false;
+        let autoLockTimeout = null;
+        let fpTimer = null;
+        let introTimer = null;
+        let butterflyTrackRaf = null;
+        let butterflyInterval = null;
+
+        function syncPinInput() {
+            currentPin = document.getElementById('pinInput').value.trim();
+            document.getElementById('errorMsg').classList.add('hidden');
+        }
+        function appendNum(num) {
+            if (currentPin.length < 10) {
+                currentPin += num;
+                document.getElementById('pinInput').value = currentPin;
+                document.getElementById('errorMsg').classList.add('hidden');
+            }
+        }
+        function clearPin() {
+            currentPin = "";
+            document.getElementById('pinInput').value = "";
+            document.getElementById('errorMsg').classList.add('hidden');
+        }
+        function checkPin() {
+            const val = document.getElementById('pinInput').value.trim();
+            if (val === CORRECT_PIN || currentPin === CORRECT_PIN) unlockApp();
+            else {
+                clearPin();
+                document.getElementById('errorMsg').classList.remove('hidden');
+            }
+        }
+
+        function startFingerprint() {
+            document.getElementById('fingerprintStatus').textContent = "جاري التحقق من نبض القلب... ❤️";
+            document.getElementById('fingerprintStatus').classList.add("text-romantic-300");
+            fpTimer = setTimeout(unlockApp, 1800);
+        }
+        function cancelFingerprint() {
+            clearTimeout(fpTimer);
+            if (!isUnlocked) {
+                document.getElementById('fingerprintStatus').textContent = "اضغطي مطولاً (ثانيتين) على بصمة القلب للدخول";
+                document.getElementById('fingerprintStatus').classList.remove("text-romantic-300");
+            }
+        }
+
+        function unlockApp() {
+            isUnlocked = true;
+            document.getElementById('lockScreen').classList.add('hidden');
+            document.getElementById('appContent').classList.remove('hidden');
+            document.getElementById('flyingButterfly').classList.remove('hidden');
+            document.getElementById('butterflyNameTag').classList.remove('hidden');
+            startButterflyFlight();
+            initWheel();
+            initPuzzle();
+            loadQuiz();
+            renderCapsules();
+            startCounter(DEFAULT_START_DATE);
+            setTimeout(initScratchCard, 200);
+            setTimeout(playIntroNames, 120);
+        }
+
+        function lockVault() {
+            isUnlocked = false;
+            clearTimeout(autoLockTimeout);
+            clearInterval(butterflyInterval);
+            cancelAnimationFrame(butterflyTrackRaf);
+            clearTimeout(introTimer);
+
+            const overlay = document.getElementById('introOverlay');
+            if (overlay) overlay.classList.add('hidden', 'fade-out');
+
+            if (typeof songPlayer !== "undefined") {
+                songPlayer.pause();
+                const previewEl = document.getElementById("songVideoPreview");
+                if (previewEl) previewEl.pause();
+                updateSongPlayButton(false);
+            }
+
+            clearPin();
+            document.getElementById('appContent').classList.add('hidden');
+            document.getElementById('flyingButterfly').classList.add('hidden');
+            document.getElementById('butterflyNameTag').classList.add('hidden');
+            document.getElementById('lockScreen').classList.remove('hidden');
+        }
+
+        document.addEventListener("visibilitychange", () => {
+            if (!isUnlocked) return;
+            if (document.hidden) autoLockTimeout = setTimeout(lockVault, 8000);
+            else clearTimeout(autoLockTimeout);
+        });
+
+        function playIntroNames() {
+            if (!isUnlocked) return;
+            const overlay = document.getElementById('introOverlay');
+            if (!overlay) return;
+            clearTimeout(introTimer);
+            overlay.classList.remove('hidden', 'fade-out');
+            introTimer = setTimeout(dismissIntro, 6000);
+        }
+
+        function dismissIntro() {
+            const overlay = document.getElementById('introOverlay');
+            if (!overlay || overlay.classList.contains('hidden')) return;
+            clearTimeout(introTimer);
+            overlay.classList.add('fade-out');
+            setTimeout(() => overlay.classList.add('hidden'), 700);
+        }
+
+        function switchTab(tabId, btn) {
+            document.querySelectorAll('.tab-panel').forEach(p => p.classList.add('hidden'));
+            document.getElementById(tabId).classList.remove('hidden');
+            document.querySelectorAll('.nav-tab').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            if (tabId === 'tab-vault') {
+                startCounter();
+                setTimeout(initScratchCard, 100);
+            }
+        }
+
+        const butterflyMessages = [
+            "آية 💗 عبدالرحمن — مع بعض للأبد 🦋❤️",
+            "رسالة سريعة من الفراشة: حد بيحبك أكتر مما تتخيلي دلوقتي ✨",
+            "ابتسمي.. ضحكتك بتخلي الدنيا أهدى وأجمل بكتير 🌸",
+            "إنتي أجمل صدفة وأحلى اختيار حصل في حياتي ❤️"
+        ];
+        const butterflyLabels = ["آية 💗 عبدالرحمن", "مع بعض للأبد", "آية 💗", "عبدالرحمن 💗"];
+        let butterflyLabelIdx = 0;
+
+        function syncButterflyTag() {
+            const bf = document.getElementById('flyingButterfly');
+            const tag = document.getElementById('butterflyNameTag');
+            if (bf && tag && isUnlocked) {
+                const rect = bf.getBoundingClientRect();
+                tag.style.left = (rect.left + rect.width / 2) + 'px';
+                tag.style.top = rect.top + 'px';
+            }
+            butterflyTrackRaf = requestAnimationFrame(syncButterflyTag);
+        }
+
+        function startButterflyFlight() {
+            const bf = document.getElementById('flyingButterfly');
+            const tag = document.getElementById('butterflyNameTag');
+            function moveBf() {
+                if (!isUnlocked) return;
+                bf.style.left = Math.max(20, Math.random() * (window.innerWidth - 70)) + 'px';
+                bf.style.top = Math.max(50, Math.random() * (window.innerHeight - 70)) + 'px';
+                if (tag) {
+                    butterflyLabelIdx = (butterflyLabelIdx + 1) % butterflyLabels.length;
+                    tag.textContent = butterflyLabels[butterflyLabelIdx];
+                }
+            }
+            moveBf();
+            clearInterval(butterflyInterval);
+            butterflyInterval = setInterval(moveBf, 3200);
+            cancelAnimationFrame(butterflyTrackRaf);
+            syncButterflyTag();
+        }
+        function catchButterfly() {
+            document.getElementById('butterflyMsgText').textContent = `"${butterflyMessages[Math.floor(Math.random() * butterflyMessages.length)]}"`;
+            document.getElementById('butterflyModal').classList.remove('hidden');
+        }
+
+        const baseReasons = [
+            "لأنك بتفهميني من غير ما أضطر أبرر كل كلمة.",
+            "لأن ضحكتك بتغير مود يومي كله في ثانية.",
+            "لأن وجودك جنبي بيديني إحساس بالأمان والهدوء.",
+            "لأنك بتهتمي بأصغر التفاصيل اللي محدش بياخد باله منها.",
+            "لأن كلامنا سوا مبيخلصش ومش بزهق منه أبداً.",
+            
+            ];
+        const all100Reasons = Array.from({ length: 100 }, (_, i) => {
+            if (i < baseReasons.length) return baseReasons[i];
+            const templates = [
+                `السبب رقم ${i + 1}: لأن طريقتك في الكلام بتخلي أبسط المواقف ذكرى حلوة.`,
+                `السبب رقم ${i + 1}: لأنك دايماً بتختاري الخير والنية الصافية مع كل الناس.`,
+                `السبب رقم ${i + 1}: لأن وجودك في حياتي نعمة بحمد ربنا عليها كل يوم يا آية.`,
+                `السبب رقم ${i + 1}: لأنك بتقدري تحولي أي يوم عادي ليوم يستاهل يتحكي.`
+            ];
+            return templates[i % templates.length];
+        });
+        let currentReasonIdx = 0;
+        function nextReason() { currentReasonIdx = (currentReasonIdx + 1) % 100; updateReasonUI(); }
+        function randomReason() { currentReasonIdx = Math.floor(Math.random() * 100); updateReasonUI(); }
+        function updateReasonUI() {
+            document.getElementById('reasonNumber').textContent = currentReasonIdx + 1;
+            document.getElementById('reasonText').textContent = `"${all100Reasons[currentReasonIdx]}"`;
+        }
+
+        const jarNotes = [
+            "مجاملة: عيونك فيهم هدوء يطمن أي حد يبص لهم ❤️",
+            "ذكرى: فاكر أول مرة ضحكنا فيها من قلبنا؟ لسه فاكر تفاصيلها كأنها إمبارح ✨",
+            "رسالة: مهما كان يومك تقيل، افتكري إنك أغلى حاجة عندي 🌸",
+            "تحدي لطيف: ابعتيلي دلوقتي إيموجي بيعبر عن مودك حالا 💌",
+            "كلمة من القلب: إنتي أحلى حاجة حصلت في دنيتي يا آية 👑",
+            "تذكير: اشربي مية وخدي نفس عميق وريحي نفسك شوية 💙"
+        ];
+        function drawJarNote() {
+            document.getElementById('jarNoteText').textContent = jarNotes[Math.floor(Math.random() * jarNotes.length)];
+        }
+
+        const starWishes = [
+            "أمنية: أتمنى كل أحلامك تتحقق واحدة ورا التانية وأنا جنبك بشوفك بتنجحي 🌟",
+            "ذكرى: كل كلامنا بالليل وضحكنا على حاجات صغيرة مفيش حد فاهمها غيرنا ✨",
+            "رسالة: لو السما مليانة نجوم، فإنتي النجمة الوحيدة اللي منورة حياتي ❤️",
+            "أمنية: أتمنى نلف أماكن كتير سوا ونجمع صور وذكريات في كل مكان 🗺️",
+            "ذكرى: أول مرة حسيت فيها إنك بقيتي أقرب حد لقلبي 💫",
+            "رسالة: ربنا يديمك ليا نعمة وسند وفرحة متنتهيش أبداً 🤲",
+            "أمنية: أتمنى تفضلي دايماً بتضحكي من قلبك ومن غير أي هم 🌸"
+        ];
+        function showStarWish(idx) {
+            const box = document.getElementById('starWishText');
+            if (idx === 'aya') {
+                box.innerHTML = `<span class="text-amber-300 font-bold">🌟 نجمة آية الخاصة:</span> "سميت النجمة دي باسمك عشان تفضل منورة في سما الخزينة زي ما إنتي منورة حياتي كلها يا آية ❤️"`;
+            } else {
+                box.textContent = starWishes[idx];
+            }
+        }
+
+        const doorSecrets = [
+            "مفاجأة النهاردة: ليكي عندي عزومة على أكتر حاجة بتحبيها في أقرب خروجة 🍰❤️",
+            "رسالة اليوم: إنتي تستاهلي كل حاجة حلوة في الدنيا من غير مجهود ✨",
+            "سؤال اليوم: إيه أكتر أغنية بتفكرك بيا لما تسمعيها؟ 🎶",
+            "تحدي النهاردة: خدي صورة سيلفي وإنتي مبتسمة واحتفظي بيها للذكرى 📸",
+            "كلمة سرية: بحبك أكتر من إمبارح وأقل من بكرة يا آية ❤️",
+            "تذكير اليوم: فخور بيكي وبكل خطوة بتاخديها في حياتك 🌟",
+            "هدية معنوية: النهاردة يوم راحة ليكي من أي تفكير زيادة 💙"
+        ];
+        function openMysteryDoor() {
+            const dayOfYear = Math.floor((new Date() - new Date(new Date().getFullYear(), 0, 0)) / 86400000);
+            document.getElementById('doorDayBadge').textContent = `محتوى يوم ${new Date().toLocaleDateString('ar-EG')}`;
+            document.getElementById('doorContentText').textContent = doorSecrets[dayOfYear % doorSecrets.length];
+            document.getElementById('doorResultBox').classList.remove('hidden');
+        }
+
+        const forestSpots = [
+            "🌳 عند شجرة البلوط: لقيتي ورقة قديمة مكتوب عليها (حبنا بيكبر ويثبت مع الأيام زي الشجرة دي ❤️).",
+            "🌸 عند زهرة القمر: الزهرة فتحت وطلعتلك مجاملة (إنتي أرق من الورد وأجمل من القمر في تمامه ✨).",
+            "🍄 جوه الكوخ الصغير: لقيتي كوباية شوكولاتة سخنة ورسالة (دفى قلبك وراحتك عندي بالدنيا ☕).",
+            "🌊 عند نبع الأمنيات: رميتي عملة في المية وطلعت أمنية (يا رب نفضل سوا العمر كله في سعادة 💫).",
+            "🦉 حارس الغابة بيقولك: (صاحب الخزينة دي بيحبك حب ملهوش حدود وبيخاف عليكي من الهوا 🦉❤️).",
+            "🎁 جوه الصندوق المخفي: لقيتي مفتاح ذهبي مكتوب عليه (مفتاح قلبي معاكي إنتي وبس 🗝️)."
+        ];
+        const discoveredForest = new Set();
+        function exploreForest(idx, btn) {
+            discoveredForest.add(idx);
+            btn.classList.add('border-amber-400', 'bg-emerald-800/60');
+            document.getElementById('forestCounter').textContent = `${discoveredForest.size} / 6`;
+            document.getElementById('forestResult').textContent = forestSpots[idx];
+        }
+
+        const wheelItems = ["رسالة حب ❤️", "تحدي لطيف 🎯", "مجاملة حلوة ✨", "ذكرى قديمة 📸", "عزومة 🍫", "اعتراف 💌"];
+        const wheelColors = ["#e11d48", "#d97706", "#7c3aed", "#0284c7", "#059669", "#db2777"];
+        const wheelOutcomes = [
+            "رسالة حب: إنتي أجمل نعمة ربنا رزقني بيها في حياتي يا آية ❤️",
+            "تحدي لطيف: ابعتيلي دلوقتي رسالة تقولي فيها أكتر كلمة بتحبي تسمعيها مني 🎯",
+            "مجاملة حلوة: ضحكتك لوحدها كفيلة تخليني أنسى أي تعب في الدنيا ✨",
+            "ذكرى قديمة: افتكري أول خروجة لينا سوا.. كنت مبسوط كأني ملكت الدنيا 📸",
+            "جائزة: كسبتي عزومة على الحلو أو المشروب اللي تختاريه المرة الجاية 🍫",
+            "اعتراف: كل يوم يعدي عليا معاكي بتأكد إني اخترت صح 💌"
+        ];
+        let currentRotation = 0;
+        function initWheel() {
+            const canvas = document.getElementById('wheelCanvas');
+            const ctx = canvas.getContext('2d');
+            const arc = (2 * Math.PI) / wheelItems.length;
+            ctx.clearRect(0, 0, 256, 256);
+            wheelItems.forEach((label, i) => {
+                const angle = i * arc;
+                ctx.beginPath();
+                ctx.fillStyle = wheelColors[i];
+                ctx.moveTo(128, 128);
+                ctx.arc(128, 128, 124, angle, angle + arc);
+                ctx.fill();
+                ctx.save();
+                ctx.translate(128, 128);
+                ctx.rotate(angle + arc / 2);
+                ctx.fillStyle = "#fff";
+                ctx.font = "bold 13px 'Reem Kufi'";
+                ctx.textAlign = "right";
+                ctx.fillText(label, 110, 5);
+                ctx.restore();
+            });
+        }
+        function spinWheel() {
+            currentRotation += Math.floor(Math.random() * 360) + 1440;
+            document.getElementById('wheelCanvas').style.transform = `rotate(${currentRotation}deg)`;
+            setTimeout(() => {
+                const normalized = (360 - (currentRotation % 360) + 270) % 360;
+                const index = Math.floor(normalized / (360 / wheelItems.length)) % wheelItems.length;
+                document.getElementById('wheelResultText').textContent = wheelOutcomes[index];
+            }, 4000);
+        }
+
+        const puzzleEmojis = ["🌹", "❤️", "✨", "🦋", "👑", "🌙", "💫", "🎀", "💎"];
+        let puzzleState = [...puzzleEmojis];
+        let selectedTile = null;
+        function initPuzzle() { shufflePuzzle(); }
+        function shufflePuzzle() {
+            puzzleState = [...puzzleEmojis].sort(() => Math.random() - 0.5);
+            selectedTile = null;
+            document.getElementById('puzzleStatus').textContent = "رتبي الرموز زي الترتيب الأصلي: 🌹 ❤️ ✨ / 🦋 👑 🌙 / 💫 🎀 💎";
+            renderPuzzle();
+        }
+        function renderPuzzle() {
+            const grid = document.getElementById('puzzleGrid');
+            grid.innerHTML = "";
+            puzzleState.forEach((item, idx) => {
+                const btn = document.createElement('button');
+                btn.type = "button";
+                btn.className = `rounded-xl text-3xl flex items-center justify-center transition ${
+                    selectedTile === idx ? "bg-romantic-600 scale-95 border-2 border-amber-300" : "bg-white/10 hover:bg-white/20"
+                }`;
+                btn.textContent = item;
+                btn.onclick = () => handleTileClick(idx);
+                grid.appendChild(btn);
+            });
+        }
+        function handleTileClick(idx) {
+            if (selectedTile === null) selectedTile = idx;
+            else {
+                [puzzleState[selectedTile], puzzleState[idx]] = [puzzleState[idx], puzzleState[selectedTile]];
+                selectedTile = null;
+                if (puzzleState.join('') === puzzleEmojis.join('')) {
+                    document.getElementById('puzzleStatus').textContent = "🎉 شاطرة! كسبتي المفاجأة: إنتي ملكة قلبي للأبد يا آية 👑❤️";
+                }
+            }
+            renderPuzzle();
+        }
+
+        let catchInterval = null, catchTimerInt = null, catchScore = 0;
+        function startCatchGame() {
+            const arena = document.getElementById('catchArena');
+            arena.innerHTML = "";
+            catchScore = 0;
+            let timeLeft = 20;
+            document.getElementById('catchScore').textContent = "0";
+            document.getElementById('catchTime').textContent = timeLeft;
+            catchInterval = setInterval(() => {
+                const el = document.createElement('span');
+                el.className = 'falling-item';
+                el.textContent = Math.random() > 0.3 ? '❤️' : '⭐';
+                el.style.left = Math.random() * 85 + '%';
+                el.onclick = () => {
+                    catchScore += (el.textContent === '⭐' ? 2 : 1);
+                    document.getElementById('catchScore').textContent = catchScore;
+                    el.remove();
+                };
+                arena.appendChild(el);
+                setTimeout(() => el.remove(), 2700);
+            }, 550);
+            catchTimerInt = setInterval(() => {
+                timeLeft--;
+                document.getElementById('catchTime').textContent = timeLeft;
+                if (timeLeft <= 0) {
+                    clearInterval(catchInterval);
+                    clearInterval(catchTimerInt);
+                    arena.innerHTML = `<div class="text-center"><p class="text-lg font-bold text-amber-300 mb-2">انتهى الوقت! جمعتي ${catchScore} نقطة 🎉</p><button type="button" onclick="startCatchGame()" class="px-5 py-2 rounded-xl bg-romantic-600 text-white text-xs font-bold">العب تاني ❤️</button></div>`;
+                }
+            }, 1000);
+        }
+
+        const quizData = [
+            { q: "1. إيه أكتر حاجة بتفرحني في يومي؟", opts: ["ضحكتك وكلامك معايا", "النوم", "الزحمة"], ans: 0 },
+            { q: "2. لو زعلانة، إيه أول حاجة بعملها؟", opts: ["بطنشك", "بطمن عليكي وأسمعك", "بغير الموضوع"], ans: 1 },
+            { q: "3. مكانك فين عندي؟", opts: ["زي أي حد", "في حتة لوحدك مفيش زيها", "مش عارف"], ans: 1 },
+            { q: "4. أحلى وقت في اليوم هو...", opts: ["وقت الشغل", "الوقت اللي بنتكلم فيه سوا", "الصبح بدري"], ans: 1 },
+            { q: "5. مين أجمل آية في الكون؟", opts: ["إنتي طبعاً ❤️", "حد تاني", "مفيش"], ans: 0 }
+        ];
+        let qIndex = 0, qScore = 0;
+        function loadQuiz() {
+            const container = document.getElementById('quizContainer');
+            if (qIndex >= quizData.length) {
+                container.innerHTML = `<div class="text-center py-6"><p class="text-lg font-bold text-cyan-200 mb-2">خلصتي الاختبار! نتيجتك ${qScore} من ${quizData.length} 🎉</p><button type="button" onclick="resetQuiz()" class="px-4 py-2 rounded-xl bg-cyan-600 text-white text-xs font-bold">إعادة الأسئلة</button></div>`;
+                return;
+            }
+            const item = quizData[qIndex];
+            document.getElementById('quizQuestion').textContent = item.q;
+            const optsDiv = document.getElementById('quizOptions');
+            optsDiv.innerHTML = "";
+            item.opts.forEach((opt, i) => {
+                const b = document.createElement('button');
+                b.type = "button";
+                b.className = "w-full text-right px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-semibold transition";
+                b.textContent = opt;
+                b.onclick = () => answerQuiz(i);
+                optsDiv.appendChild(b);
+            });
+        }
+        function answerQuiz(choice) {
+            if (choice === quizData[qIndex].ans) {
+                qScore++;
+                document.getElementById('quizFeedback').textContent = "إجابة صح! عارفاني كويس ❤️";
+                document.getElementById('quizFeedback').className = "text-xs mt-3 font-semibold text-emerald-300";
+            } else {
+                document.getElementById('quizFeedback').textContent = "قريبة.. بس الإجابة التانية أصح 😄";
+                document.getElementById('quizFeedback').className = "text-xs mt-3 font-semibold text-amber-300";
+            }
+            document.getElementById('quizScoreBadge').textContent = `النتيجة: ${qScore} / 5`;
+            qIndex++;
+            setTimeout(loadQuiz, 900);
+        }
+        function resetQuiz() {
+            qIndex = 0; qScore = 0;
+            document.getElementById('quizScoreBadge').textContent = "النتيجة: 0 / 5";
+            document.getElementById('quizContainer').innerHTML = `<p id="quizQuestion" class="font-bold text-base text-white mb-4"></p><div id="quizOptions" class="space-y-2.5"></div><p id="quizFeedback" class="text-xs mt-3 font-semibold"></p>`;
+            loadQuiz();
+        }
+
+        let lovePoints = 30;
+        function carePet(action) {
+            const avatar = document.getElementById('petAvatar');
+            const mood = document.getElementById('petMoodText');
+            avatar.style.transform = "scale(1.25)";
+            setTimeout(() => avatar.style.transform = "scale(1)", 300);
+            if (action === 'feed') { lovePoints += 10; mood.textContent = "يم يم! شكراً على الأكل يا آية 🍓❤️"; }
+            if (action === 'play') { lovePoints += 10; mood.textContent = "اللعب معاكي أحلى حاجة 🎈✨"; }
+            if (action === 'hug') { lovePoints += 15; mood.textContent = "أحلى حضن في الدنيا 🤗💕"; }
+            document.getElementById('petLovePoints').textContent = lovePoints;
+        }
+        function buyDecor(icon, name, cost, btn) {
+            if (lovePoints < cost) {
+                document.getElementById('petMoodText').textContent = `محتاجة ${cost} نقطة حب عشان تفتحي ${name} ❤️`;
+                return;
+            }
+            lovePoints -= cost;
+            document.getElementById('petLovePoints').textContent = lovePoints;
+            const span = document.createElement('span');
+            span.textContent = icon;
+            span.title = name;
+            document.getElementById('roomDecorDisplay').appendChild(span);
+            btn.disabled = true;
+            btn.classList.add('opacity-40');
+            btn.textContent = `${icon} مفتوح`;
+            document.getElementById('petMoodText').textContent = `ضفتي ${name} لغرفتنا الجميلة! 🏡✨`;
+        }
+
+        const treasureTexts = [
+            "🗝️ المفتاح الأول: لقيتي رسالة بتقول (بداية كل طريق حلو في حياتي كانت يوم ما عرفتك).",
+            "🗝️ المفتاح الثاني: في جزيرة الذكريات لقيتي صورة لضحكتك وإحساس إنك أغلى الناس.",
+            "🗝️ المفتاح الثالث: على جسر الوعد لقيتي عهد إني أفضل دايماً سندك وأمانك.",
+            "💎 وصلتي للكنز الكبير يا آية! الكنز الحقيقي مش ذهب ولا هدايا.. الكنز هو وجودك إنتي في حياتي للأبد ❤️👑"
+        ];
+        function unlockTreasureStep(stepIdx) {
+            document.getElementById('treasureMessageText').textContent = treasureTexts[stepIdx];
+            const nextStep = document.getElementById(`step-${stepIdx + 1}`);
+            const nextBtn = document.getElementById(`btn-step-${stepIdx + 1}`);
+            if (nextStep && nextBtn) {
+                nextStep.classList.remove('opacity-60', 'bg-white/5');
+                nextStep.classList.add('bg-amber-500/15', 'border-amber-400/40');
+                nextBtn.disabled = false;
+                nextBtn.className = "px-3.5 py-2 rounded-xl bg-amber-500 text-slate-950 font-bold text-xs";
+                nextBtn.textContent = "افتحي";
+            }
+        }
+
+        const calmMessages = [
+            "مش محتاجة تشرحي أو تبرري أي حاجة دلوقتي.. خدي وقتك بالكامل، وأنا موجود في صفك زي ما أنا دايماً.",
+            "لو الدنيا ضغطاكي ومش عارفة تقولي إيه، سيبيها تعدي خطوة خطوة.. أنا مش مستعجل ومش همل منك.",
+            "حقك تزعلي وحقك تتعبي، ومش لازم تكوني قوية طول الوقت.. اللي يزعلك يزعّلني."
+        ];
+        let calmIdx = 0;
+        function nextCalmMessage() {
+            calmIdx = (calmIdx + 1) % calmMessages.length;
+            document.getElementById("calmMainMessage").innerText = `"${calmMessages[calmIdx]}"`;
+        }
+
+        const thinkingMessages = [
+            "دلوقتي في اللحظة دي بالظبط خطرتي على بالي وابتسمت من غير سبب ❤️",
+            "بفكر فيكي يا آية وبتمنى لو كنتي جنبي دلوقتي نكمل كلامنا المعتاد.",
+            "وحشاني تفاصيلك الصغيرة، وصوتك، وكل حاجة حلوة بتيجي من ناحيتك."
+        ];
+        let thinkIdx = 0;
+        function openThinkingModal() {
+            document.getElementById("thinkingText").innerText = thinkingMessages[thinkIdx];
+            document.getElementById("thinkingModal").classList.remove("hidden");
+        }
+        function nextThinkingText() {
+            thinkIdx = (thinkIdx + 1) % thinkingMessages.length;
+            document.getElementById("thinkingText").innerText = thinkingMessages[thinkIdx];
+        }
+
+        let capsules = JSON.parse(localStorage.getItem("ayaTimeCapsules")) || [
+            { title: "رسالة مفتوحة", openDate: "2025-01-01", message: "إحنا عدينا محطات كتير ولسه مكملين مع بعض ❤️" },
+            { title: "مفاجأة مستقبلية", openDate: "2027-07-01", message: "الرسالة دي هتفتح لوحدها في تاريخها ✨" }
+        ];
+        function openCapsuleModal() { document.getElementById("capsuleModal").classList.remove("hidden"); }
+        function saveCapsule() {
+            const title = document.getElementById("capsuleTitle").value.trim();
+            const openDate = document.getElementById("capsuleDate").value;
+            const message = document.getElementById("capsuleMessage").value.trim();
+            if (!title || !openDate || !message) return;
+            capsules.unshift({ title, openDate, message });
+            localStorage.setItem("ayaTimeCapsules", JSON.stringify(capsules));
+            document.getElementById("capsuleModal").classList.add("hidden");
+            renderCapsules();
+        }
+        function renderCapsules() {
+            const grid = document.getElementById("capsulesGrid");
+            const today = new Date().toISOString().split("T")[0];
+            grid.innerHTML = "";
+            capsules.forEach(c => {
+                const open = today >= c.openDate;
+                grid.innerHTML += `<div class="p-4 rounded-2xl border ${open ? "bg-amber-500/15 border-amber-400/30" : "bg-white/5 border-white/10"}"><div class="flex justify-between text-xs text-amber-300 mb-1"><span>${open ? "🔓 مفتوحة" : "🔒 مقفولة"}</span><span>${c.openDate}</span></div><h4 class="font-bold text-sm mb-1">${c.title}</h4><p class="font-amiri text-sm text-slate-200">${open ? c.message : "تفتح تلقائياً يوم " + c.openDate}</p></div>`;
+            });
+        }
+
+        function initScratchCard() {
+            const canvas = document.getElementById('scratchCanvas');
+            if (!canvas) return;
+            const ctx = canvas.getContext('2d');
+            const rect = canvas.parentElement.getBoundingClientRect();
+            canvas.width = rect.width || 400;
+            canvas.height = rect.height || 200;
+            ctx.fillStyle = '#94a3b8';
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+            ctx.fillStyle = '#0f172a';
+            ctx.font = 'bold 16px "Reem Kufi"';
+            ctx.textAlign = 'center';
+            ctx.fillText('خربشي هنا لكشف الرسالة ✨', canvas.width / 2, canvas.height / 2);
+
+            let down = false;
+            const draw = (e) => {
+                if (!down) return;
+                const r = canvas.getBoundingClientRect();
+                const x = (e.clientX || (e.touches && e.touches[0].clientX)) - r.left;
+                const y = (e.clientY || (e.touches && e.touches[0].clientY)) - r.top;
+                ctx.globalCompositeOperation = 'destination-out';
+                ctx.beginPath();
+                ctx.arc(x, y, 22, 0, Math.PI * 2);
+                ctx.fill();
+            };
+            canvas.onmousedown = (e) => { down = true; draw(e); };
+            canvas.onmousemove = draw;
+            window.onmouseup = () => down = false;
+            canvas.ontouchstart = (e) => { down = true; draw(e); };
+            canvas.ontouchmove = draw;
+            canvas.ontouchend = () => down = false;
+        }
+
+        let timer;
+        const DEFAULT_START_DATE = "2025-07-31T00:00:00";
+
+        function startCounter(customDateValue) {
+            clearInterval(timer);
+            const inputEl = document.getElementById("startDate");
+            const val = customDateValue || (inputEl ? inputEl.value : DEFAULT_START_DATE);
+            if (!val) return;
+            const start = new Date(val);
+            if (isNaN(start.getTime()) || start > new Date()) return;
+
+            function tick() {
+                const now = new Date();
+                const diff = Math.max(0, now - start);
+                const totalDays = Math.floor(diff / 86400000);
+                document.getElementById("years").textContent = Math.floor(totalDays / 365);
+                document.getElementById("months").textContent = Math.floor((totalDays % 365) / 30);
+                document.getElementById("days").textContent = totalDays % 30;
+                document.getElementById("hours").textContent = Math.floor((diff / 3600000) % 24);
+                document.getElementById("minutes").textContent = Math.floor((diff / 60000) % 60);
+                document.getElementById("seconds").textContent = Math.floor((diff / 1000) % 60);
+                document.getElementById("message").textContent = "يحسب تلقائياً من 31/7/2025 ❤️";
+            }
+            tick();
+            timer = setInterval(tick, 1000);
+        }
+
+        window.addEventListener("DOMContentLoaded", () => {
+            const inputEl = document.getElementById("startDate");
+            if (inputEl && !inputEl.value) inputEl.value = "2025-07-31T00:00";
+            startCounter(DEFAULT_START_DATE);
+            renderSongsPlaylist();
+            if (SONGS_PLAYLIST.length) loadSongAt(0, false);
+        });
+
+        function addNewPhoto(e) {
+            const file = e.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = (ev) => {
+                const div = document.createElement('div');
+                div.className = 'glass-card rounded-2xl overflow-hidden';
+                div.innerHTML = `<img src="${ev.target.result}" class="w-full h-44 object-cover"><div class="p-3"><h4 class="font-bold text-sm">ذكرى جديدة ❤️</h4></div>`;
+                document.getElementById('galleryGrid').prepend(div);
+            };
+            reader.readAsDataURL(file);
+        }
+
+        const bgMusic = document.getElementById("bgMusic");
+        
+        function toggleMusic() {
+            if (bgMusic.paused) {
+                bgMusic.play().then(() => document.getElementById("musicLabel").textContent = "إيقاف")
+                    .catch(() => alert("ضع ملف music.mp3 بجوار ملف index.html"));
+            } else {
+                bgMusic.pause();
+                document.getElementById("musicLabel").textContent = "موسيقى";
+            }
+        }
+        function toggleMute() {
+            bgMusic.muted = !bgMusic.muted;
+            document.getElementById("muteIcon").className = bgMusic.muted ? "fa-solid fa-volume-xmark" : "fa-solid fa-volume-high";
+        }
+
+        /* ================= 🎶 مكتبة الأغاني (14 أغنية MPEG / MP4) ================= */
+        const SONGS_PLAYLIST = [
+            { title: "الأغنية 1", note: "ذكرى خاصة", src: "songs/song1.mp3", type: "mpeg" },
+            { title: "الأغنية 2", note: "لحظة هادية", src: "songs/song2.mp3", type: "mpeg" },
+            { title: "الأغنية 3", note: "على الطريق", src: "songs/song3.mp3", type: "mpeg" },
+            { title: "الأغنية 4", note: "سهرة", src: "songs/song4.mp3", type: "mpeg" },
+            { title: "الأغنية 5", note: "أول مرة", src: "songs/song5.mp3", type: "mpeg" },
+            { title: "الأغنية 6", note: "مفضلة", src: "songs/song6.mp3", type: "mp4" },
+            { title: "الأغنية 7", note: "رايقة", src: "songs/song7.mp3", type: "mp4" },
+            { title: "الأغنية 8", note: "تفاصيل", src: "songs/song8.mp3", type: "mpeg" },
+            { title: "الأغنية 9", note: "مع بعض", src: "songs/song9.mp3", type: "mp4" },
+            { title: "الأغنية 10", note: "نبض", src: "songs/song10.mp3", type: "mpeg" },
+            { title: "الأغنية 11", note: "ذكرياتنا", src: "songs/song11.mp3", type: "mpeg" },
+            { title: "الأغنية 12", note: "ليل", src: "songs/song12.mp3", type: "mp4" },
+            { title: "الأغنية 13", note: "ضحكة", src: "songs/song13.mp3", type: "mpeg" },
+            { title: "الأغنية 14", note: "للأبد", src: "songs/song14.mp3", type: "mp4" }
+        ];
+
+        const songPlayer = document.createElement("video");
+        songPlayer.preload = "metadata";
+        let currentSongIdx = 0;
+        let isShuffleSongs = false;
+        let isRepeatSong = false;
+
+        function formatSongTime(sec) {
+            if (!sec || isNaN(sec)) return "00:00";
+            const m = Math.floor(sec / 60);
+            const s = Math.floor(sec % 60);
+            return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+        }
+
+        function renderSongsPlaylist() {
+            const grid = document.getElementById("songsListGrid");
+            if (!grid) return;
+            grid.innerHTML = "";
+            SONGS_PLAYLIST.forEach((song, idx) => {
+                const active = idx === currentSongIdx;
+                const btn = document.createElement("button");
+                btn.type = "button";
+                btn.onclick = () => playSongAt(idx);
+                btn.className = `text-right p-3.5 rounded-2xl border transition flex items-center justify-between gap-3 ${
+                    active ? "bg-rose-600/25 border-rose-400 shadow-lg" : "bg-white/5 border-white/10 hover:bg-white/10"
+                }`;
+                btn.innerHTML = `
+                    <div class="min-w-0">
+                        <div class="text-sm font-bold text-white truncate">${idx + 1}. ${song.title}</div>
+                        <div class="text-[11px] text-slate-400 truncate">${song.note}</div>
+                    </div>
+                    <span class="text-[10px] uppercase px-2 py-0.5 rounded-md bg-black/40 text-rose-200 shrink-0">${song.type}</span>
+                `;
+                grid.appendChild(btn);
+            });
+        }
+
+        function loadSongAt(idx, autoPlay = false) {
+            currentSongIdx = (idx + SONGS_PLAYLIST.length) % SONGS_PLAYLIST.length;
+            const song = SONGS_PLAYLIST[currentSongIdx];
+            if (typeof bgMusic !== "undefined" && !bgMusic.paused) {
+                bgMusic.pause();
+                const lbl = document.getElementById("musicLabel");
+                if (lbl) lbl.textContent = "موسيقى";
+            }
+            songPlayer.src = song.src;
+            songPlayer.load();
+
+            const previewEl = document.getElementById("songVideoPreview");
+            const coverEl = document.getElementById("songAudioCover");
+            if (previewEl && coverEl) {
+                if (song.type === "mp4") {
+                    previewEl.src = song.src;
+                    previewEl.classList.remove("hidden");
+                    coverEl.classList.add("hidden");
+                } else {
+                    previewEl.pause();
+                    previewEl.classList.add("hidden");
+                    coverEl.classList.remove("hidden");
+                }
+            }
+            document.getElementById("songTrackBadge").textContent = `أغنية ${currentSongIdx + 1} من ${SONGS_PLAYLIST.length}`;
+            document.getElementById("currentSongTitle").textContent = song.title;
+            document.getElementById("currentSongMeta").textContent = song.src;
+            renderSongsPlaylist();
+
+            if (autoPlay) {
+                songPlayer.play().then(() => {
+                    if (song.type === "mp4" && previewEl) previewEl.play().catch(() => {});
+                    updateSongPlayButton(true);
+                }).catch(() => updateSongPlayButton(false));
+            } else {
+                updateSongPlayButton(false);
+            }
+        }
+
+        function playSongAt(idx) {
+            if (idx === currentSongIdx && !songPlayer.paused) {
+                songPlayer.pause();
+                const previewEl = document.getElementById("songVideoPreview");
+                if (previewEl) previewEl.pause();
+                updateSongPlayButton(false);
+                return;
+            }
+            loadSongAt(idx, true);
+        }
+
+        function togglePlayCurrentSong() {
+            if (!songPlayer.src) {
+                loadSongAt(currentSongIdx, true);
+                return;
+            }
+            const previewEl = document.getElementById("songVideoPreview");
+            if (songPlayer.paused) {
+                songPlayer.play().then(() => {
+                    if (SONGS_PLAYLIST[currentSongIdx].type === "mp4" && previewEl) previewEl.play().catch(() => {});
+                    updateSongPlayButton(true);
+                });
+            } else {
+                songPlayer.pause();
+                if (previewEl) previewEl.pause();
+                updateSongPlayButton(false);
+            }
+        }
+
+        function updateSongPlayButton(playing) {
+            const icon = document.getElementById("mainSongPlayIcon");
+            const label = document.getElementById("mainSongPlayLabel");
+            if (!icon || !label) return;
+            icon.className = playing ? "fa-solid fa-pause" : "fa-solid fa-play";
+            label.textContent = playing ? "إيقاف" : "تشغيل";
+        }
+
+        function nextSong() {
+            if (isShuffleSongs) {
+                let rand = Math.floor(Math.random() * SONGS_PLAYLIST.length);
+                if (rand === currentSongIdx && SONGS_PLAYLIST.length > 1) rand = (rand + 1) % SONGS_PLAYLIST.length;
+                loadSongAt(rand, true);
+            } else {
+                loadSongAt(currentSongIdx + 1, true);
+            }
+        }
+        function prevSong() { loadSongAt(currentSongIdx - 1, true); }
+
+        function seekSong(val) {
+            if (!songPlayer.duration) return;
+            const target = (val / 100) * songPlayer.duration;
+            songPlayer.currentTime = target;
+            const previewEl = document.getElementById("songVideoPreview");
+            if (previewEl && !previewEl.classList.contains("hidden")) previewEl.currentTime = target;
+        }
+        function setSongsVolume(val) {
+            songPlayer.volume = Number(val);
+            const previewEl = document.getElementById("songVideoPreview");
+            if (previewEl) previewEl.volume = Number(val);
+        }
+        function toggleShuffleSongs() {
+            isShuffleSongs = !isShuffleSongs;
+            const btn = document.getElementById("shuffleSongsBtn");
+            btn.classList.toggle("bg-rose-600/40", isShuffleSongs);
+            btn.classList.toggle("border", isShuffleSongs);
+            btn.classList.toggle("border-rose-400", isShuffleSongs);
+        }
+        function toggleRepeatSong() {
+            isRepeatSong = !isRepeatSong;
+            const btn = document.getElementById("repeatSongBtn");
+            btn.classList.toggle("bg-rose-600/40", isRepeatSong);
+            btn.classList.toggle("border", isRepeatSong);
+            btn.classList.toggle("border-rose-400", isRepeatSong);
+        }
+
+        songPlayer.addEventListener("timeupdate", () => {
+            const seek = document.getElementById("songSeekBar");
+            const cur = document.getElementById("songCurrentTime");
+            const dur = document.getElementById("songDuration");
+            if (!seek || !songPlayer.duration) return;
+            seek.value = (songPlayer.currentTime / songPlayer.duration) * 100;
+            cur.textContent = formatSongTime(songPlayer.currentTime);
+            dur.textContent = formatSongTime(songPlayer.duration);
+        });
+        songPlayer.addEventListener("ended", () => {
+            if (isRepeatSong) {
+                songPlayer.currentTime = 0;
+                songPlayer.play();
+            } else {
+                nextSong();
+            }
+        });
+
+        setInterval(() => {
+            const h = document.createElement('div');
+            h.className = 'heart-particle';
+            h.innerHTML = '<i class="fa-solid fa-heart text-romantic-500 text-xs"></i>';
+            h.style.left = Math.random() * 100 + 'vw';
+            document.getElementById('heartsContainer').appendChild(h);
+            setTimeout(() => h.remove(), 9000);
+        }, 700);
+    </script>
+</body>
+</html>
