@@ -306,7 +306,7 @@
                 <button type="button" onclick="switchTab('tab-games', this)" class="nav-tab px-4 py-2.5 rounded-2xl glass-card text-sm font-bold transition flex items-center gap-2">🎡 مدينة الألعاب والعجلة</button>
                 <button type="button" onclick="switchTab('tab-world', this)" class="nav-tab px-4 py-2.5 rounded-2xl glass-card text-sm font-bold transition flex items-center gap-2">🏡 عالمنا الصغير والكنز</button>
                 <button type="button" onclick="switchTab('tab-vault', this)" class="nav-tab px-4 py-2.5 rounded-2xl glass-card text-sm font-bold transition flex items-center gap-2">🕰️ الذكريات والعداد</button>
-                <button type="button" onclick="switchTab('tab-songs', this)" class="nav-tab px-4 py-2.5 rounded-2xl glass-card text-sm font-bold transition flex items-center gap-2">🎶 أغانينا (8)</button>
+                <button type="button" onclick="switchTab('tab-songs', this)" class="nav-tab px-4 py-2.5 rounded-2xl glass-card text-sm font-bold transition flex items-center gap-2">🎶 أغانينا (7)</button>
             </nav>
 
             <!-- TAB 1 -->
@@ -657,7 +657,7 @@
                 <section class="glass-card rounded-3xl p-6 md:p-8 border border-rose-400/30">
                     <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 mb-5">
                         <div>
-                            <h2 class="text-2xl font-bold gradient-text">🎶 أغانينا الخاصة (8 أغانٍ)</h2>
+                            <h2 class="text-2xl font-bold gradient-text">🎶 أغانينا الخاصة (7 أغانٍ)</h2>
                             <p class="text-slate-300 text-xs sm:text-sm mt-1">قائمة جاهزة من أغانينا <span class="text-rose-300 font-semibold">MP3</span> — شغّليها بالترتيب من غير ما تختاري أي ملف</p>
                         </div>
                         <div class="flex items-center gap-2">
@@ -678,9 +678,9 @@
                             </div>
 
                             <div class="flex-1 w-full text-center md:text-right space-y-2">
-                                <span id="songTrackBadge" class="inline-block text-xs px-3 py-0.5 rounded-full bg-rose-500/20 text-rose-200 font-bold">أغنية 1 من 8</span>
+                                <span id="songTrackBadge" class="inline-block text-xs px-3 py-0.5 rounded-full bg-rose-500/20 text-rose-200 font-bold">أغنية 1 من 7</span>
                                 <h3 id="currentSongTitle" class="text-xl font-bold text-white">اختاري أغنية للتشغيل</h3>
-                                <p id="currentSongMeta" class="text-xs text-slate-400" dir="ltr">Albumaty.Com_kayrwky_samwray.mp3.mpeg</p>
+                                <p id="currentSongMeta" class="text-xs text-slate-400" dir="ltr">Hussain Al Jassmi - Ana Wel Amar _ Album HJ2025 _ حسين الجسمي - انا والقمر(MP3_70K).mp3</p>
 
                                 <div class="pt-2">
                                     <input type="range" id="songSeekBar" value="0" min="0" max="100" step="0.1" oninput="seekSong(this.value)" class="w-full accent-rose-500 cursor-pointer">
@@ -1383,7 +1383,6 @@
 
         /* ================= 🎶 مكتبة الأغاني (8 أغانٍ MP3 جاهزة) ================= */
         const SONGS_PLAYLIST = [
-            { title: "ساموراي", note: "كايروكي", file: "Albumaty.Com_kayrwky_samwray.mp3.mpeg", src: "Albumaty.Com_kayrwky_samwray.mp3.mpeg", type: "mp3" },
             { title: "أنا والقمر", note: "حسين الجسمي", file: "Hussain Al Jassmi - Ana Wel Amar _ Album HJ2025 _ حسين الجسمي - انا والقمر(MP3_70K).mp3", src: "Hussain%20Al%20Jassmi%20-%20Ana%20Wel%20Amar%20_%20Album%20HJ2025%20_%20%D8%AD%D8%B3%D9%8A%D9%86%20%D8%A7%D9%84%D8%AC%D8%B3%D9%85%D9%8A%20-%20%D8%A7%D9%86%D8%A7%20%D9%88%D8%A7%D9%84%D9%82%D9%85%D8%B1(MP3_70K).mp3", type: "mp3" },
             { title: "كل وعد", note: "وائل جسار", file: "Wael Jassar - Koul Waad [ Official Video Clip ] _ وائل جسار - كل وعد(MP3_70K).mp3", src: "Wael%20Jassar%20-%20Koul%20Waad%20%5B%20Official%20Video%20Clip%20%5D%20_%20%D9%88%D8%A7%D8%A6%D9%84%20%D8%AC%D8%B3%D8%A7%D8%B1%20-%20%D9%83%D9%84%20%D9%88%D8%B9%D8%AF(MP3_70K).mp3", type: "mp3" },
             { title: "حلم حياتي", note: "وائل جسار - من فيلم توأم روحي", file: "أغنية حلم حياتى _ وائل جسار_ من فيلم تؤام روحى _- حسن الرداد _ امينه خليل _ عائشة بن احم(MP3_7.mp3", src: "%D8%A3%D8%BA%D9%86%D9%8A%D8%A9%20%D8%AD%D9%84%D9%85%20%D8%AD%D9%8A%D8%A7%D8%AA%D9%89%20_%20%D9%88%D8%A7%D8%A6%D9%84%20%D8%AC%D8%B3%D8%A7%D8%B1_%20%D9%85%D9%86%20%D9%81%D9%8A%D9%84%D9%85%20%D8%AA%D8%A4%D8%A7%D9%85%20%D8%B1%D9%88%D8%AD%D9%89%20_-%20%D8%AD%D8%B3%D9%86%20%D8%A7%D9%84%D8%B1%D8%AF%D8%A7%D8%AF%20_%20%D8%A7%D9%85%D9%8A%D9%86%D9%87%20%D8%AE%D9%84%D9%8A%D9%84%20_%20%D8%B9%D8%A7%D8%A6%D8%B4%D8%A9%20%D8%A8%D9%86%20%D8%A7%D8%AD%D9%85(MP3_7.mp3", type: "mp3" },
