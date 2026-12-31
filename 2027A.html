@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>آية ❤️ عبدالرحمن | 2027</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700;900&display=swap');
+
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ background:#03040d;color:white;
+ font-family:'Cairo',sans-serif;
+ overflow-x:hidden;
+}
+#sky{position:fixed;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.stars{position:fixed;inset:0;z-index:0;pointer-events:none;
+ background-image:
+ radial-gradient(1px 1px at 10% 20%,white 99%,transparent),
+ radial-gradient(2px 2px at 80% 30%,white 99%,transparent),
+ radial-gradient(1px 1px at 40% 70%,white 99%,transparent),
+ radial-gradient(2px 2px at 60% 90%,white 99%,transparent);
+ background-size:170px 170px;
+ animation:starMove 35s linear infinite;
+}
+@keyframes starMove{to{transform:translateY(-170px)}}
+
+.hero{
+ min-height:100svh;position:relative;z-index:2;
+ display:flex;flex-direction:column;align-items:center;
+ justify-content:center;text-align:center;
+ padding:85px 18px 55px;isolation:isolate;
+}
+.hero:before{
+ content:"";position:absolute;inset:0;z-index:-2;
+ background:radial-gradient(ellipse at 50% 40%,#3b194a55,transparent 65%);
+}
+.moon{
+ position:absolute;top:7%;left:8%;
+ width:75px;height:75px;border-radius:50%;
+ background:radial-gradient(circle at 35% 35%,#fff,#e9ddc5 65%,#9b8b75);
+ box-shadow:0 0 35px #fff7c455,0 0 90px #fff5;
+}
+.intro{opacity:0;animation:up 2s 1s forwards}
+.eyebrow{color:#f1cf91;letter-spacing:4px;font-size:12px;margin-bottom:12px}
+.english{font-family:Georgia,serif;font-style:italic;
+ font-size:clamp(37px,8vw,76px);color:#ffdfa0;
+ text-shadow:0 0 25px #ffb54b}
+.year{
+ font-family:Georgia,serif;font-size:clamp(80px,17vw,140px);
+ line-height:1.1;
+ background:linear-gradient(#fff8d5,#ffc46a,#e77b30);
+ color:transparent;background-clip:text;
+ filter:drop-shadow(0 0 15px #ffae52);
+}
+.names{
+ display:flex;align-items:center;justify-content:center;
+ gap:14px;flex-wrap:wrap;margin:27px 0 10px;
+ opacity:0;transform:scale(.6);transition:1.7s;
+}
+.names.show{opacity:1;transform:scale(1)}
+.name{
+ font-family:'Amiri',serif;font-size:clamp(42px,9vw,75px);
+ color:#ffb3d3;text-shadow:0 0 14px #ff6aab,0 0 40px #ff3d8b;
+}
+.name:last-child{color:#f9d58a;text-shadow:0 0 18px #e6a642}
+.big-heart{font-size:55px;color:#ff4b94;animation:beat 1.2s infinite}
+@keyframes beat{50%{transform:scale(1.2)}}
+
+.subtitle{
+ font-family:'Amiri',serif;font-size:clamp(21px,4vw,30px);
+ color:#ffe2b4;margin-top:8px;opacity:0;transition:1.5s;
+}
+.subtitle.show{opacity:1}
+.message{
+ max-width:720px;margin:20px auto 0;
+ font-family:'Amiri',serif;font-size:clamp(17px,3.5vw,22px);
+ line-height:2.15;color:#f5e9ed;
+ opacity:0;transition:2s;text-shadow:0 2px 8px #000;
+}
+.message.show{opacity:1}
+.signature{
+ font-family:'Amiri',serif;color:#ffd58a;
+ font-size:25px;margin-top:20px;opacity:0;transition:2s;
+}
+.signature.show{opacity:1}
+
+button{font-family:'Cairo',sans-serif;cursor:pointer}
+
+.start-btn{
+ margin-top:28px;padding:14px 27px;
+ border:1px solid #f5d18b;border-radius:40px;
+ background:linear-gradient(120deg,#8c4c29,#d69a46,#8c4c29);
+ color:white;font-size:15px;font-weight:bold;
+ box-shadow:0 0 25px #e5aa4a66;opacity:0;transition:.5s;
+}
+.start-btn.show{opacity:1}
+.start-btn:hover{transform:scale(1.06)}
+
+.scene{
+ position:relative;z-index:0;height:240px;
+ width:100%;margin-top:25px;overflow:hidden;
+ background:linear-gradient(180deg,transparent,#101322 30%,#080d1c);
+}
+.city{
+ position:absolute;bottom:95px;left:0;right:0;height:105px;
+ background:
+ linear-gradient(90deg,transparent 0 3%,#101522 3% 6%,transparent 6% 8%,
+ #111726 8% 13%,transparent 13% 15%,#111726 15% 20%,
+ transparent 20% 23%,#101522 23% 28%,transparent 28% 32%,
+ #121829 32% 38%,transparent 38% 41%,#101522 41% 48%,
+ transparent 48% 52%,#111726 52% 58%,transparent 58% 62%,
+ #121829 62% 69%,transparent 69% 73%,#101522 73% 81%,
+ transparent 81% 84%,#111726 84% 91%,transparent 91%);
+}
+.city:after{
+ content:"";position:absolute;inset:0;
+ background:repeating-linear-gradient(90deg,transparent 0 22px,#f6c46a55 23px 25px,transparent 26px 39px);
+}
+.water{
+ position:absolute;bottom:0;left:0;right:0;height:100px;
+ background:linear-gradient(#12182b,#080b17);
+}
+.water:after{
+ content:"";position:absolute;inset:0;
+ background:repeating-linear-gradient(180deg,transparent 0 7px,#e5b86b22 8px 9px,transparent 10px 16px);
+ opacity:.8;
+}
+.water-light{
+ position:absolute;bottom:0;left:35%;width:30%;height:100%;
+ background:linear-gradient(180deg,#f6bc6a33,transparent);
+ filter:blur(12px);
+}
+.scene-caption{
+ position:absolute;bottom:23px;left:0;right:0;
+ text-align:center;color:#e8c987;font-size:12px;
+ letter-spacing:2px;
+}
+
+.continue{
+ position:relative;z-index:2;padding:70px 18px;
+ background:linear-gradient(180deg,#080b17,#100817);
+}
+.card{
+ max-width:720px;margin:auto;padding:32px 23px;
+ background:linear-gradient(135deg,#ffffff10,#ffffff04);
+ border:1px solid #e9c78355;border-radius:25px;
+ box-shadow:0 0 50px #e4a84a0b;
+ backdrop-filter:blur(12px);text-align:center;
+}
+.card h2{font-family:'Amiri',serif;color:#f8d68d;font-size:32px;margin-bottom:20px}
+.card p{font-family:'Amiri',serif;color:#e8dce7;line-height:2.3;font-size:20px}
+
+.player{
+ margin:25px auto 0;max-width:480px;
+ padding:22px;border-radius:22px;
+ background:#ffffff0c;border:1px solid #e7c47766;
+}
+.player h3{color:#f8d68d;margin-bottom:15px;font-family:'Amiri',serif}
+.player-controls{display:flex;justify-content:center;align-items:center;gap:15px;margin-top:12px}
+.player-controls button{
+ width:52px;height:52px;border-radius:50%;
+ border:1px solid #d8b46e;background:#ffffff12;color:white;
+ font-size:19px;
+}
+.player input{width:100%;accent-color:#e6b76b;margin-top:6px;direction:ltr}
+.song-title{font-size:14px;color:#e5cda0;margin:10px 0 4px}
+footer{position:relative;z-index:2;text-align:center;color:#b9a1b5;padding:25px;font-size:12px}
+
+.butterfly{
+ position:fixed;z-index:5;width:48px;height:48px;
+ pointer-events:none;opacity:0;transition:opacity 2s;
+ animation:fly 13s ease-in-out infinite alternate;
+ filter:drop-shadow(0 0 10px #ff9bc7);
+}
+.butterfly.show{opacity:.9}
+.butterfly svg{width:100%;height:100%}
+.wing{transform-box:fill-box;transform-origin:center;animation:flap .35s infinite alternate}
+@keyframes flap{to{transform:scaleX(.18)}}
+@keyframes fly{
+ 0%{transform:translate(0,0) rotate(-10deg)}
+ 35%{transform:translate(40px,-60px) rotate(12deg)}
+ 70%{transform:translate(-25px,-110px) rotate(-8deg)}
+ 100%{transform:translate(35px,-40px) rotate(15deg)}
+}
+.heart-float{
+ position:fixed;z-index:4;pointer-events:none;color:#ff6fa9;
+ text-shadow:0 0 15px #ff438a;
+ animation:heartUp 8s linear forwards;
+}
+@keyframes heartUp{
+ 0%{transform:translateY(0) scale(.5);opacity:0}
+ 15%{opacity:.9}
+ 100%{transform:translateY(-100vh) scale(1.3);opacity:0}
+}
+.petal{
+ position:fixed;top:-30px;z-index:4;pointer-events:none;
+ width:13px;height:19px;border-radius:90% 10% 80% 20%;
+ background:linear-gradient(135deg,#ffb1c8,#a40d45);
+ animation:fall linear forwards;
+}
+@keyframes fall{to{transform:translate3d(var(--drift),110vh,0) rotate(800deg)}}
+@keyframes up{to{opacity:1;transform:translateY(0)}}
+
+@media(max-width:480px){
+ .moon{width:48px;height:48px}
+ .hero{padding-top:90px}
+ .name{font-size:44px}
+ .message{font-size:17px}
+ .card{padding:25px 17px}
+}
+</style>
+</head>
+
+<body>
+
+<canvas id="sky"></canvas>
+<div class="stars"></div>
+
+
+<!-- Butterflies -->
+<div class="butterfly" style="top:25%;left:7%">
+<svg viewBox="0 0 100 100">
+<g fill="#ff9ac6" stroke="#ffe3dc" stroke-width="1.5">
+<path class="wing" d="M50 48C20 0 0 8 9 44C14 70 39 70 50 52Z"/>
+<path class="wing" d="M50 48C80 0 100 8 91 44C86 70 61 70 50 52Z"/>
+<path class="wing" d="M49 52C16 53 19 92 43 81L50 57Z"/>
+<path class="wing" d="M51 52C84 53 81 92 57 81L50 57Z"/>
+</g>
+<path d="M50 38Q40 10 31 17M50 38Q60 10 69 17" stroke="white" fill="none"/>
+<path d="M50 40L50 79" stroke="white" stroke-width="3"/>
+</svg>
+</div>
+
+<div class="butterfly" style="top:55%;right:7%;animation-delay:2s">
+<svg viewBox="0 0 100 100">
+<g fill="#d9aaff" stroke="#fff1ff" stroke-width="1.5">
+<path class="wing" d="M50 45C15 0 0 23 13 54C20 72 41 68 50 50Z"/>
+<path class="wing" d="M50 45C85 0 100 23 87 54C80 72 59 68 50 50Z"/>
+<path class="wing" d="M49 52C15 60 28 95 45 82L50 58Z"/>
+<path class="wing" d="M51 52C85 60 72 95 55 82L50 58Z"/>
+</g>
+<path d="M50 42L50 80" stroke="white" stroke-width="3"/>
+</svg>
+</div>
+
+<main class="hero">
+<div class="moon"></div>
+
+<div class="intro">
+ <div class="eyebrow">A NIGHT MADE FOR YOU</div>
+ <div class="english">Happy New Year</div>
+ <div class="year">2027</div>
+</div>
+
+<div class="names" id="names">
+ <span class="name">عبدالرحمن</span>
+ <span class="big-heart">♥</span>
+ <span class="name">آية</span>
+</div>
+
+<div class="subtitle" id="subtitle">
+ سنة جديدة.. وحكاية لسه مكملة ❤️
+</div>
+
+<div class="message" id="message">
+ آية.. ❤️
+ <br>
+ سنة جديدة بتبدأ، ومعاها أمنيات كتير،
+ لكن فيه أمنية واحدة بتفضل في قلبي قبل أي حاجة..
+ إنك تكوني دايمًا بخير وسعيدة.
+ <br>
+ مش عاوز السنة دي تكون مجرد رقم جديد في التقويم،
+ عاوزها تكون بداية لحكايات أجمل،
+ وضحكات أكتر، وذكريات تفضل عايشة جوانا مهما عدّى الوقت.
+ <br>
+ بتمنى أشوفك دايمًا مبسوطة،
+ وتحققي كل حاجة نفسك فيها،
+ وتكون أيامك مليانة راحة وفرحة ونجاح.
+ <br>
+ يمكن الكلام مهما كان جميل مش هيقدر يوصف مكانتك عندي،
+ لكن حابب تعرفي إن وجودك بيفرق،
+ وإن تفاصيلك الصغيرة ليها مكان كبير في قلبي.
+</div>
+
+<div class="signature" id="signature">
+ كل سنة وإنتِ أجمل حكاية في حياتي ❤️
+ <br>عبدالرحمن
+</div>
+
+<button class="start-btn" id="startBtn"
+onclick="document.getElementById('continue').scrollIntoView({behavior:'smooth'})">
+ ابدأ رحلتنا في 2027 ❤️ ↓
+</button>
+
+<!-- Night lake background -->
+<div class="scene">
+ <div class="city"></div>
+ <div class="water">
+  <div class="water-light"></div>
+ </div>
+ <div class="scene-caption">A BEAUTIFUL NIGHT • 2027</div>
+</div>
+</main>
+
+<section class="continue" id="continue">
+<div class="card">
+ <h2>إلى آية.. من عبدالرحمن ❤️</h2>
+ <p>
+ لو كان بإيدي أهديكي حاجة مع بداية السنة،
+ كنت ههديكي أيام حلوة متخلصش،
+ وضحكة تفضل على وشك،
+ وراحة تسكن قلبك.
+ <br><br>
+ أتمنى السنة دي تكون بداية لكل حاجة جميلة،
+ وإنك تفضلي دايمًا فخورة بنفسك وبكل خطوة بتاخديها.
+ <br><br>
+ مش مهم السنة هتعدي إزاي،
+ المهم إننا نستقبلها بأمل،
+ ونسيب للأيام فرصة تحكيلنا حكايات جديدة.
+ <br><br>
+ <span style="color:#ffd58b">Happy New Year, Aya ❤️</span>
+ </p>
+
+ <div class="player">
+  <h3>🎵 أغنيتنا</h3>
+  <div class="song-title" id="songTitle">أنا والقمر</div>
+  <audio id="audio" src="song.mp3" preload="metadata"></audio>
+  <input type="range" id="progress" value="0" min="0" max="100">
+  <div class="player-controls">
+   <button onclick="playPause()" id="playBtn">▶</button>
+  </div>
+ </div>
+</div>
+</section>
+
+<footer>
+ Made with love ❤️
+ <br> Aya & Abdelrahman • 2027
+</footer>
+
+<script>
+// ===============================
+// FIREWORKS
+// ===============================
+const canvas=document.getElementById('sky');
+const ctx=canvas.getContext('2d');
+let W,H,dpr,rockets=[],particles=[],stars=[];
+
+function resize(){
+ dpr=Math.min(devicePixelRatio||1,2);
+ W=innerWidth;H=innerHeight;
+ canvas.width=W*dpr;canvas.height=H*dpr;
+ canvas.style.width=W+'px';canvas.style.height=H+'px';
+ ctx.setTransform(dpr,0,0,dpr,0,0);
+ stars=Array.from({length:Math.min(180,Math.floor(W*H/4000))},()=>({
+  x:Math.random()*W,y:Math.random()*H,
+  r:Math.random()*1.4+.3,a:Math.random(),s:Math.random()*.025+.005
+ }));
+}
+addEventListener('resize',resize);resize();
+
+const colors=['#ffcf69','#ff477e','#65d9ff','#d68cff','#fff4d1','#ff8c50','#a7ffdd','#ffadd8'];
+const rand=(a,b)=>Math.random()*(b-a)+a;
+
+class Rocket{
+ constructor(){
+  this.x=rand(W*.08,W*.92);this.y=H+5;
+  this.target=rand(H*.1,H*.55);this.speed=rand(6,9);
+  this.color=colors[Math.floor(rand(0,colors.length))];
+  this.trail=[];this.done=false;
+ }
+ update(){
+  this.trail.push({x:this.x,y:this.y});
+  if(this.trail.length>12)this.trail.shift();
+  this.y-=this.speed;this.speed*=.998;
+  if(this.y<=this.target){explode(this.x,this.y,this.color);this.done=true}
+ }
+ draw(){
+  ctx.beginPath();
+  this.trail.forEach((p,i)=>i?ctx.lineTo(p.x,p.y):ctx.moveTo(p.x,p.y));
+  ctx.strokeStyle=this.color;ctx.lineWidth=2;
+  ctx.shadowBlur=15;ctx.shadowColor=this.color;ctx.stroke();
+  ctx.beginPath();ctx.arc(this.x,this.y,2.2,0,Math.PI*2);
+  ctx.fillStyle='#fff';ctx.fill();ctx.shadowBlur=0;
+ }
+}
+class Spark{
+ constructor(x,y,color,angle,speed){
+  this.x=x;this.y=y;this.vx=Math.cos(angle)*speed;
+  this.vy=Math.sin(angle)*speed;this.color=color;
+  this.life=rand(65,115);this.max=this.life;
+  this.size=rand(.8,2.5);this.twinkle=Math.random()>.5;
+ }
+ update(){
+  this.vx*=.985;this.vy*=.985;this.vy+=.045;
+  this.x+=this.vx;this.y+=this.vy;this.life--;
+ }
+ draw(){
+  ctx.globalAlpha=this.life/this.max*(this.twinkle?rand(.6,1):1);
+  ctx.fillStyle=this.color;ctx.shadowBlur=12;ctx.shadowColor=this.color;
+  ctx.beginPath();ctx.arc(this.x,this.y,this.size,0,Math.PI*2);ctx.fill();
+  ctx.globalAlpha=1;ctx.shadowBlur=0;
+ }
+}
+function explode(x,y,color){
+ for(let i=0;i<(W<600?90:150);i++)
+  particles.push(new Spark(x,y,color,Math.random()*Math.PI*2,rand(1.2,6.8)));
+ for(let i=0;i<30;i++)
+  particles.push(new Spark(x,y,'#fff4ce',Math.random()*Math.PI*2,rand(1,4)));
+}
+function launch(){rockets.push(new Rocket())}
+
+function animate(){
+ ctx.fillStyle='rgba(3,4,13,.20)';
+ ctx.fillRect(0,0,W,H);
+ stars.forEach(s=>{
+  s.a+=s.s;ctx.globalAlpha=.3+Math.abs(Math.sin(s.a))*.7;
+  ctx.fillStyle='white';ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,Math.PI*2);ctx.fill();
+ });
+ ctx.globalAlpha=1;
+ rockets.forEach(r=>{r.update();r.draw()});
+ rockets=rockets.filter(r=>!r.done);
+ particles.forEach(p=>{p.update();p.draw()});
+ particles=particles.filter(p=>p.life>0);
+ requestAnimationFrame(animate);
+}
+requestAnimationFrame(animate);
+
+// Opening sequence
+setTimeout(()=>{for(let i=0;i<8;i++)setTimeout(launch,i*450)},3500);
+setInterval(()=>{launch();if(Math.random()>.65)launch()},1050);
+
+setTimeout(()=>document.getElementById('names').classList.add('show'),8500);
+setTimeout(()=>document.getElementById('subtitle').classList.add('show'),10500);
+setTimeout(()=>document.getElementById('message').classList.add('show'),12500);
+setTimeout(()=>{
+ document.getElementById('signature').classList.add('show');
+ document.getElementById('startBtn').classList.add('show');
+ document.querySelectorAll('.butterfly').forEach(b=>b.classList.add('show'));
+},16500);
+
+// ===============================
+// HEARTS AND ROSE PETALS
+// ===============================
+function makeHeart(){
+ const h=document.createElement('div');
+ h.className='heart-float';h.textContent=Math.random()>.35?'♥':'♡';
+ h.style.left=rand(2,96)+'vw';h.style.bottom='-30px';
+ h.style.fontSize=rand(14,30)+'px';h.style.animationDuration=rand(6,11)+'s';
+ document.body.appendChild(h);setTimeout(()=>h.remove(),11000);
+}
+setInterval(()=>{
+ if(document.getElementById('names').classList.contains('show'))makeHeart();
+},650);
+
+function makePetal(){
+ const p=document.createElement('div');p.className='petal';
+ p.style.left=rand(0,100)+'vw';
+ p.style.setProperty('--drift',rand(-120,120)+'px');
+ p.style.animationDuration=rand(7,13)+'s';
+ document.body.appendChild(p);setTimeout(()=>p.remove(),14000);
+}
+setInterval(()=>{
+ if(document.getElementById('message').classList.contains('show'))makePetal();
+},750);
+
+
+
+// ===============================
+// MUSIC PLAYER (one song)
+// ===============================
+const audio=document.getElementById('audio');
+const playBtn=document.getElementById('playBtn');
+const progress=document.getElementById('progress');
+
+function playPause(){
+ if(audio.paused){
+  audio.play().then(()=>{playBtn.textContent='❚❚';})
+   .catch(()=>alert('حط ملف الأغنية باسم song.mp3 جنب 2027.html'));
+ }else{
+  audio.pause();playBtn.textContent='▶';
+ }
+}
+audio.addEventListener('ended',()=>{playBtn.textContent='▶';progress.value=0;});
+audio.addEventListener('timeupdate',()=>{
+ if(audio.duration)progress.value=audio.currentTime/audio.duration*100;
+});
+progress.addEventListener('input',e=>{
+ if(audio.duration)audio.currentTime=e.target.value/100*audio.duration;
+});
+</script>
+</body>
+</html>
