@@ -327,7 +327,7 @@ onclick="document.getElementById('continue').scrollIntoView({behavior:'smooth'})
  <div class="player">
   <h3>🎵 أغنيتنا</h3>
   <div class="song-title" id="songTitle">أنا والقمر</div>
-  <audio id="audio" src="song.mp3" preload="metadata"></audio>
+  <audio id="audio" src="song.mp3.mpeg" preload="metadata"></audio>
   <input type="range" id="progress" value="0" min="0" max="100">
   <div class="player-controls">
    <button onclick="playPause()" id="playBtn">▶</button>
@@ -479,7 +479,7 @@ const progress=document.getElementById('progress');
 function playPause(){
  if(audio.paused){
   audio.play().then(()=>{playBtn.textContent='❚❚';})
-   .catch(()=>alert('حط ملف الأغنية باسم song.mp3 جنب 2027.html'));
+   .catch(()=>alert('الأغنية مش موجودة جنب الصفحة'));
  }else{
   audio.pause();playBtn.textContent='▶';
  }
