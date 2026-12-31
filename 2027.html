@@ -88,12 +88,7 @@ body{
 .signature.show{opacity:1}
 
 button{font-family:'Cairo',sans-serif;cursor:pointer}
-.music-btn{
- position:fixed;top:16px;right:15px;z-index:20;
- padding:10px 16px;border:1px solid #e8c98a88;
- border-radius:30px;background:#ffffff12;color:#ffe3ad;
- backdrop-filter:blur(12px);
-}
+
 .start-btn{
  margin-top:28px;padding:14px 27px;
  border:1px solid #f5d18b;border-radius:40px;
@@ -158,20 +153,6 @@ button{font-family:'Cairo',sans-serif;cursor:pointer}
 .card h2{font-family:'Amiri',serif;color:#f8d68d;font-size:32px;margin-bottom:20px}
 .card p{font-family:'Amiri',serif;color:#e8dce7;line-height:2.3;font-size:20px}
 
-.player{
- margin:25px auto 0;max-width:480px;
- padding:22px;border-radius:22px;
- background:#ffffff0c;border:1px solid #e7c47766;
-}
-.player h3{color:#f8d68d;margin-bottom:15px}
-.player-controls{display:flex;justify-content:center;gap:15px;margin-top:12px}
-.player-controls button{
- width:43px;height:43px;border-radius:50%;
- border:1px solid #d8b46e;background:#ffffff12;color:white;
- font-size:17px;
-}
-.player input{width:100%;accent-color:#e6b76b}
-.song-title{font-size:13px;color:#e5cda0;margin:12px 0}
 footer{position:relative;z-index:2;text-align:center;color:#b9a1b5;padding:25px;font-size:12px}
 
 .butterfly{
@@ -224,9 +205,6 @@ footer{position:relative;z-index:2;text-align:center;color:#b9a1b5;padding:25px;
 <canvas id="sky"></canvas>
 <div class="stars"></div>
 
-<button class="music-btn" onclick="toggleMusic()" id="musicBtn">
-♫ تشغيل الموسيقى
-</button>
 
 <!-- Butterflies -->
 <div class="butterfly" style="top:25%;left:7%">
@@ -331,18 +309,6 @@ onclick="document.getElementById('continue').scrollIntoView({behavior:'smooth'})
  <br><br>
  <span style="color:#ffd58b">Happy New Year, Aya ❤️</span>
  </p>
-
- <div class="player">
-  <h3>🎵 موسيقانا</h3>
-  <div class="song-title" id="songTitle">أغنية 1 ❤️</div>
-  <audio id="audio" preload="metadata"></audio>
-  <input type="range" id="progress" value="0" min="0" max="100">
-  <div class="player-controls">
-   <button onclick="previousSong()">⏮</button>
-   <button onclick="playPause()" id="playBtn">▶</button>
-   <button onclick="nextSong()">⏭</button>
-  </div>
- </div>
 </div>
 </section>
 
@@ -477,55 +443,7 @@ setInterval(()=>{
  if(document.getElementById('message').classList.contains('show'))makePetal();
 },750);
 
-// ===============================
-// MUSIC PLAYER
-// ===============================
-// ضع مجلد songs بجوار index.html
-// وضع داخله song1.mp3 إلى song12.mp3
 
-const songs=Array.from({length:12},(_,i)=>({
- name:`أغنية ${i+1} ❤️`,
- file:`songs/song${i+1}.mp3`
-}));
-
-let currentSong=0;
-const audio=document.getElementById('audio');
-
-function loadSong(){
- audio.src=songs[currentSong].file;
- document.getElementById('songTitle').textContent=songs[currentSong].name;
- document.getElementById('playBtn').textContent='▶';
-}
-function playPause(){
- if(audio.paused){
-  audio.play().then(()=>{
-   document.getElementById('playBtn').textContent='❚❚';
-  }).catch(()=>alert('تأكد من وجود ملفات الأغاني داخل مجلد songs'));
- }else{
-  audio.pause();
-  document.getElementById('playBtn').textContent='▶';
- }
-}
-function nextSong(){
- currentSong=(currentSong+1)%songs.length;
- loadSong();playPause();
-}
-function previousSong(){
- currentSong=(currentSong-1+songs.length)%songs.length;
- loadSong();playPause();
-}
-audio.addEventListener('ended',nextSong);
-audio.addEventListener('timeupdate',()=>{
- if(audio.duration){
-  document.getElementById('progress').value=audio.currentTime/audio.duration*100;
- }
-});
-document.getElementById('progress').addEventListener('input',e=>{
- if(audio.duration)audio.currentTime=e.target.value/100*audio.duration;
-});
-loadSong();
-
-function toggleMusic(){playPause()}
 </script>
 </body>
 </html>
