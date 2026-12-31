@@ -492,6 +492,6 @@ progress.addEventListener('input',e=>{
  if(audio.duration)audio.currentTime=e.target.value/100*audio.duration;
 });
 </script>
+ <script>document.addEventListener('click',function(){var a=document.getElementById('audio');if(a&&a.paused)a.play().catch(function(){})},{once:true})</script>
 </body>
 </html>
-<script>document.addEventListener('click',function(){var a=document.getElementById('audio');if(a&&a.paused)a.play().catch(function(){})},{once:true})</script>
