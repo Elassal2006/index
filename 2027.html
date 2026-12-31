@@ -153,6 +153,20 @@ button{font-family:'Cairo',sans-serif;cursor:pointer}
 .card h2{font-family:'Amiri',serif;color:#f8d68d;font-size:32px;margin-bottom:20px}
 .card p{font-family:'Amiri',serif;color:#e8dce7;line-height:2.3;font-size:20px}
 
+.player{
+ margin:25px auto 0;max-width:480px;
+ padding:22px;border-radius:22px;
+ background:#ffffff0c;border:1px solid #e7c47766;
+}
+.player h3{color:#f8d68d;margin-bottom:15px;font-family:'Amiri',serif}
+.player-controls{display:flex;justify-content:center;align-items:center;gap:15px;margin-top:12px}
+.player-controls button{
+ width:52px;height:52px;border-radius:50%;
+ border:1px solid #d8b46e;background:#ffffff12;color:white;
+ font-size:19px;
+}
+.player input{width:100%;accent-color:#e6b76b;margin-top:6px;direction:ltr}
+.song-title{font-size:14px;color:#e5cda0;margin:10px 0 4px}
 footer{position:relative;z-index:2;text-align:center;color:#b9a1b5;padding:25px;font-size:12px}
 
 .butterfly{
@@ -309,6 +323,16 @@ onclick="document.getElementById('continue').scrollIntoView({behavior:'smooth'})
  <br><br>
  <span style="color:#ffd58b">Happy New Year, Aya ❤️</span>
  </p>
+
+ <div class="player">
+  <h3>🎵 أغنيتنا</h3>
+  <div class="song-title" id="songTitle">أنا والقمر</div>
+  <audio id="audio" src="song.mp3" preload="metadata"></audio>
+  <input type="range" id="progress" value="0" min="0" max="100">
+  <div class="player-controls">
+   <button onclick="playPause()" id="playBtn">▶</button>
+  </div>
+ </div>
 </div>
 </section>
 
@@ -444,6 +468,29 @@ setInterval(()=>{
 },750);
 
 
+
+// ===============================
+// MUSIC PLAYER (one song)
+// ===============================
+const audio=document.getElementById('audio');
+const playBtn=document.getElementById('playBtn');
+const progress=document.getElementById('progress');
+
+function playPause(){
+ if(audio.paused){
+  audio.play().then(()=>{playBtn.textContent='❚❚';})
+   .catch(()=>alert('حط ملف الأغنية باسم song.mp3 جنب 2027.html'));
+ }else{
+  audio.pause();playBtn.textContent='▶';
+ }
+}
+audio.addEventListener('ended',()=>{playBtn.textContent='▶';progress.value=0;});
+audio.addEventListener('timeupdate',()=>{
+ if(audio.duration)progress.value=audio.currentTime/audio.duration*100;
+});
+progress.addEventListener('input',e=>{
+ if(audio.duration)audio.currentTime=e.target.value/100*audio.duration;
+});
 </script>
 </body>
 </html>
